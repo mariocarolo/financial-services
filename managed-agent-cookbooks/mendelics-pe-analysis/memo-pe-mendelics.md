@@ -4,13 +4,19 @@
 **Confidencial — Uso Interno do Comitê de Investimento**
 **Data de referência:** Maio de 2026
 
+*Fontes primárias utilizadas nesta análise: Goldman Sachs Initiation of Coverage — Caris Life Sciences (CAI), 1 de abril de 2026; Citi Research Initiation of Coverage — Natera (NTRA), 7 de janeiro de 2026; ABC Brasil — Project Farber Confidential Information Memorandum, maio de 2026; modelo financeiro do investidor (Project Farber).*
+
 ---
 
 ## Sumário Executivo
 
-Este memo apresenta uma análise comparativa entre **Mendelics** e três empresas públicas globais do setor de medicina genômica diagnóstica: **Natera**, **Guardant Health** e **Caris Life Sciences**. O objetivo é contextualizar o posicionamento de Mendelics dentro de um setor em expansão acelerada, explicar a dinâmica de valuation elevado com EBITDA negativo ou limitado que caracteriza os comps públicos, e identificar os principais vetores de valor e risco relevantes para uma decisão de investimento em Private Equity.
+Este memo apresenta uma análise comparativa entre **Mendelics** e três empresas de genômica diagnóstica: **Natera** (NTRA, público), **Guardant Health** (GH, público) e **Caris Life Sciences** (CAI, IPO em 2025, agora público). O objetivo é contextualizar o posicionamento de Mendelics dentro de um setor em expansão acelerada, explicar a dinâmica de valuation elevado com EBITDA negativo ou limitado que caracteriza os comps, e identificar os principais vetores de valor e risco relevantes para uma decisão de investimento em Private Equity.
 
-A análise está organizada em oito blocos: (1) visão geral das empresas, (2) fontes de receita, (3) estrutura de custos e COGS, (4) SG&A e despesas operacionais, (5) EBITDA e rentabilidade, (6) valuation e múltiplos, (7) comparação com Mendelics no contexto brasileiro e (8) conclusões para o comitê de investimento.
+**Destaques factuais críticos extraídos dos documentos de análise (IoC/CIM):**
+- **Caris** atingiu EBITDA positivo e FCF positivo em FY25 — descrito pelo Goldman Sachs como "a rare feat in the high-growth diagnostics space". A aprovação da FDA do MI Cancer Seek em novembro de 2024 como companion diagnostic (CDx) gerou uplift de ASP de +83% (de US$ 2.198 → US$ 4.026), com gross margin chegando a 75% no Q4 2025.
+- **Natera** projeta receita de US$ 2,2B em FY25E com Signatera (MRD) representando ~37% do total (~US$ 830M) e market share >80% no mercado de MRD. EBITDA ainda negativo (adj. -US$ 317M), mas trajetória clara de convergência para breakeven em FY26/27.
+- **Mendelics** reportou R$ 85,5M de receita líquida em FY25 (+25% YoY), EBITDA de R$ 12M (14% de margem), com MRD como próxima alavanca via parceria exclusiva com Ultima Genomics — produto em pipeline para 2026.
+- **Guardant Health** estima receita FY26E de US$ 1,27B (EBITDA negativo, US$ 168M de perda), fortemente alavancado em Shield (rastreamento CRC) e LUNAR (pharma). Sem IoC específico fornecido; dados de FY25 parcialmente inferidos de fontes secundárias e do CIM.
 
 ---
 
@@ -18,69 +24,113 @@ A análise está organizada em oito blocos: (1) visão geral das empresas, (2) f
 
 ### 1.1 Natera
 
-**Natera** (NASDAQ: NTRA) é uma empresa norte-americana fundada em 2004 e com sede em Austin, Texas. Opera como laboratório de genômica de alto volume com foco em diagnóstico reprodutivo, oncologia e transplante. Sua plataforma central é baseada em tecnologia proprietária de análise de DNA livre de células (cell-free DNA, cfDNA).
+**Natera** (NASDAQ: NTRA) foi fundada em 2003 como Gene Security Network, rebrandeada em 2007. É uma empresa de diagnóstico molecular e bioinformática que utiliza tecnologia proprietária de cfDNA (cell-free DNA). Conforme o Citi Research IoC (janeiro de 2026), *"NTRA is a molecular diagnostic and bioinformatics company that utilizes cfDNA and molecular assays to inform clinical decisions across Women's and Organ Health as well as within Oncology."*
 
-**Principais produtos e segmentos:**
-- **Panorama**: teste de triagem pré-natal não invasivo (NIPT) para aneuploidias fetais e microdeleções — produto mais maduro e principal fonte de receita histórica.
-- **Horizon**: rastreamento de portadores (carrier screening) de doenças genéticas recessivas.
-- **Signatera**: teste de DNA tumoral circulante (ctDNA) para detecção de doença residual mínima (MRD) e monitoramento de recidiva em oncologia — segmento de maior crescimento atual.
-- **Empower**: teste de predisposição hereditária a cânceres (BRCA, Lynch, entre outros).
-- **Renasight / Prospera**: testes para nefrologia e monitoramento de rejeição em transplantes renais.
+**Principais produtos e segmentos (per Citi IoC):**
+- **Panorama (NIPT)**: teste de triagem pré-natal não invasivo para aneuploidias — primeiro produto comercial de massa, lançado em 2013. Base comercialmente madura, com crescimento mais moderado.
+- **Horizon**: rastreamento de portadores de doenças genéticas recessivas — complementar ao NIPT, coletado na mesma visita pré-natal.
+- **Fetal Focus**: lançado em agosto de 2025 (novo produto). Detecta DNA fetal circulante para doenças recessivas quando o pai não está disponível para teste.
+- **Signatera (MRD)**: ctDNA personalizado e tumor-informed para detecção de doença residual mínima (MRD), monitoramento de recidiva e avaliação de resposta terapêutica em oncologia. Primeiro lançado como RUO em 2017, comercialmente disponível como LDT a partir de 2019. **Principal motor de crescimento atual** — market share >80% no mercado de MRD nos EUA.
+- **Latitude**: teste de MRD tumor-naïve, lançado em 3Q25, complementar ao Signatera.
+- **Altera**: exposição ao mercado de Therapy Selection (~TAM de US$ 6B), com WES/WTS.
+- **Prospera / Renasight**: testes para monitoramento de transplante renal e nefrologia genética.
 
-**Clientes/pagadores:** Obstetras e ginecologistas (NIPT), oncologistas (Signatera), nefrologistas (Prospera), planos de saúde privados nos EUA e Medicare/Medicaid (cobertura parcial e crescente). Parcerias com farmacêuticas para uso de Signatera em ensaios clínicos.
+**Clientes/pagadores:** Obstetras e ginecologistas (NIPT/Women's Health); oncologistas (Signatera/Oncologia); nefrologistas (Prospera); Medicare (~12% da receita pago pelo Medicare em nome de múltiplos clientes), planos privados EUA, farmacêuticas (via ensaios clínicos com Signatera como endpoint de MRD).
 
-**Posicionamento:** Líder em NIPT nos EUA; challenger crescente em oncologia de precisão via MRD com ctDNA.
+**Posicionamento:** Líder absoluto em MRD nos EUA com Signatera. O Citi IoC aponta que NTRA possui >80% de market share no MRD (solid tumors) no 3Q25, mesmo quando incluindo o mercado hematológico (>90% excluindo heme). Segundo o IoC, o management estima o TAM total do MRD em US$ 15-20B e o TAM total oncológico em US$ 50B, com Early Detection somando mais US$ 30B.
 
 ---
 
 ### 1.2 Guardant Health
 
-**Guardant Health** (NASDAQ: GH) foi fundada em 2012 e tem sede em Redwood City, Califórnia. Pioneira em biópsia líquida para oncologia, desenvolveu uma plataforma de análise de ctDNA com aplicações em diagnóstico, estadiamento, monitoramento e rastreamento de câncer.
+**Guardant Health** (NASDAQ: GH) foi fundada em 2012 e tem sede em Redwood City, CA. Pioneira em biópsia líquida oncológica, opera com plataforma de ctDNA para diagnóstico, estadiamento, monitoramento e rastreamento de câncer. Conforme o CIM da Mendelics (referência indireta), a empresa estimou seu TAM de Screening em ~US$ 50B, MRD em ~US$ 20B e Therapy Selection em ~US$ 10B no seu Investor Day.
 
 **Principais produtos e segmentos:**
-- **Guardant360 CDx**: perfil genômico abrangente de tumores via biópsia líquida para seleção de terapias-alvo em oncologia — aprovado pelo FDA como *companion diagnostic* para múltiplas drogas.
-- **Guardant360 TissueNext**: perfil genômico de tecido tumoral.
-- **Guardant Reveal**: detecção de MRD e monitoramento de recidiva em tumores sólidos.
-- **Shield**: teste de rastreamento de câncer colorretal (CRC) via biópsia líquida — aprovado pelo FDA em 2024, com cobertura Medicare sendo negociada.
-- **LUNAR Program**: plataforma de parceria com farmacêuticas para uso dos dados de ctDNA em desenvolvimento clínico de novas drogas.
+- **Guardant360 CDx**: perfil genômico abrangente (74 genes, DNA+RNA) de tumores sólidos por biópsia líquida — aprovado pelo FDA como companion diagnostic para múltiplas drogas. Padrão de referência em NGS líquido para Therapy Selection.
+- **Guardant Reveal**: MRD blood-based para monitoramento de recidiva — produto em crescimento, compete diretamente com Signatera da Natera.
+- **Shield**: teste de rastreamento de câncer colorretal (CRC) por biópsia líquida — aprovado pela FDA em 2024 como screening test. Cobertura Medicare em negociação; TAM de rastreamento populacional é transformacional (>60M americanos elegíveis).
+- **LUNAR Program**: plataforma de parceria com farmacêuticas para uso de dados de ctDNA em desenvolvimento clínico.
 
-**Clientes/pagadores:** Oncologistas, hospitais e centros de tratamento de câncer (Guardant360), gastroenterologistas (Shield), Medicare/Medicaid e planos privados, indústria farmacêutica (LUNAR). Shield representa uma expansão para rastreamento populacional de alto volume.
+**Clientes/pagadores:** Oncologistas (G360), gastroenterologistas e medicina de atenção primária (Shield), Medicare/planos privados, farmacêuticas (LUNAR). Shield representa uma mudança de perfil de clientes — requer alcance comercial muito mais amplo que oncologia pura.
 
-**Posicionamento:** Líder em perfil genômico abrangente via biópsia líquida; empresa com mais teses paralelas — diagnóstico, MRD e rastreamento — o que eleva o risco de execução mas amplia o TAM endereçável.
+**Posicionamento:** Referência em biópsia líquida para Therapy Selection oncológica. Shield é o produto de maior optionality de valor. Guardant Reveal é o produto MRD em ramp-up, mas ainda com menor market share vs. Signatera.
 
 ---
 
 ### 1.3 Caris Life Sciences
 
-**Caris Life Sciences** é uma empresa privada fundada em 1993 e com sede em Irving, Texas. Diferentemente de Natera e Guardant, Caris possui um portfólio que combina perfil molecular abrangente de tumores com uma plataforma de inteligência de dados clínicos e genômicos proprietária de larga escala.
+**Caris Life Sciences** (NYSE: CAI) fez seu IPO em 2025. Fundada em 1993 e sediada em Irving, Texas, a Caris é uma empresa de diagnóstico oncológico de tecido e líquido com plataforma de perfil molecular abrangente baseada em WES/WTS (whole exome + whole transcriptome sequencing). Conforme o Goldman Sachs IoC (abril de 2026):
 
-**Principais produtos e segmentos:**
-- **Caris Molecular Intelligence (CMI)**: perfil molecular abrangente (DNA, RNA, proteína) de tumores sólidos para guia de tratamento oncológico — considerado um dos mais completos do mercado.
-- **Treo Bioinformatics Platform**: ferramenta de bioinformática para análise e interpretação de dados moleculares, comercializada para pesquisa e desenvolvimento farmacêutico.
-- **Caris CODEai**: plataforma de dados clínicos e genômicos integrados com real-world evidence — base de dados com mais de 300.000 perfis moleculares completos.
-- **Companion Diagnostics (CDx)**: desenvolvimento de testes companheiros para farmacêuticas.
+*"Caris is an oncology diagnostics company, currently offering companion diagnostics/therapy selection testing and Pharma R&D Services, utilizing their proprietary molecular profiling platform, with pipeline opportunities in multi-cancer early detection (MCED) and minimal residual disease (MRD) to address the entire cancer care continuum."*
 
-**Clientes/pagadores:** Oncologistas, sistemas hospitalares integrados, farmacêuticas (dado real-world evidence e CDx), planos de saúde privados e Medicare.
+**Principais produtos e segmentos (per GS IoC FY25):**
 
-**Posicionamento:** Plataforma de dados e perfil molecular com ambição de se tornar o "sistema operacional" da oncologia de precisão. Base de dados proprietária é o ativo diferencial mais citado por analistas. Empresa que evoluiu de laboratório de diagnóstico para empresa de dados/tecnologia — e é esse reposicionamento que explica seu valuation potencial.
+**MI Profile (Tissue-Based Therapy Selection) — 84% da receita FY25:**
+- WES/WTS abrangendo 23.000+ genes (DNA) e 61.000+ transcritos (RNA).
+- Inclui IHC (imunohistoquímica), análise de biomarkers adicionais e AI/ML (GPSai, FOLFIRSTai).
+- **MI Cancer Seek**: versão FDA-aprovada como CDx em novembro de 2024 — aprovação PMA simultânea de WES+WTS, primeira no mercado. CDx reimbursement de US$ 8.455 vs. LDT anterior de US$ 3.500. Isso gerou ASP uplift de ASP de US$ 2.198 (FY24) → US$ 4.026 (FY25), com +63% de ASP uplift from Q1 to Q4 2025. Gross margin atingiu 75% em Q4 2025.
+- **MI Tumor Seek Hybrid**: LDT para amostras com < 50ng de DNA — custo-benefício flexível.
+
+**Caris Assure (Blood-Based / Liquid Biopsy) — 10% da receita FY25:**
+- Plataforma líquida também baseada em WES/WTS — diferenciador vs. peers que usam painéis direcionados.
+- Usado atualmente para Therapy Selection em tumores sólidos (ASP: US$ 1.651 em FY24 → US$ 2.517 em FY25, uplift de 52%).
+- Multi-modal: o mesmo produto pode ser usado para Therapy Selection (avançado/metastático), **MRD e monitoramento** (adjuvante/curativo) e Early Detection (futuro) — MRD é pipeline ativo.
+
+**Pharma R&D Services — 6% da receita FY25:**
+- Core Biopharma Services: uso de profiling para ensaios clínicos, CDx development, patient matching.
+- Caris Discovery: identificação de alvos de drogas via datasets multi-omicos + plataforma ADAPT.
+- Caris Strategic Data: licenciamento de banco de dados (>745K perfis de tumor, >6,5M testes, >38B marcadores moleculares, >13 quadrilhões de datapoints). Lançado em 2022; ~99 membros da Precision Oncology Alliance.
+
+**Pipeline 2026 (não geram receita em FY25):**
+- **Caris Detect (MCED)**: detecção de >40 tipos de câncer via WGS em sangue — launch planejado para 1H26 como LDT a US$ 3.500 (self-pay). Resultados Achieve 1: sensibilidade Stage I 60,3%, Benign specificity 98,1%.
+- **Caris Assure MRD**: expansão da plataforma Assure para MRD tumor-informed e tumor-naïve — em fase de submissão de dados ao MolDx para cobertura e pricing.
+- **Caris Chromoseq**: WGS/WTS para malignidades hematológicas.
+
+**Clientes/pagadores:** Oncologistas, centros de tratamento de câncer, farmacêuticas; Medicare (cobertura via NCD 90.2 pós-CDx), planos privados.
+
+**Posicionamento crítico:** Caris é a única empresa do setor que usa WES+WTS (não painéis restritos) como padrão em todos os pacientes, fornecendo a visão mais completa do genoma tumoral em um único teste. Esse diferencial técnico é a base do CDx premium pricing. A transição de LDT para CDx é a mudança econômica mais significativa do setor em FY25 — e a Caris foi a primeira a capturá-la com o MI Cancer Seek.
 
 ---
 
 ### 1.4 Mendelics
 
-**Mendelics** é uma empresa brasileira fundada em 2010 e com sede em São Paulo. É considerada o maior laboratório de genética diagnóstica do Brasil, com portfólio amplo cobrindo doenças raras, pré-natal, oncologia, farmacogenômica e triagem neonatal ampliada.
+**Mendelics Análise Genômica S.A.** foi fundada em 2012 em São Paulo e é o maior laboratório de diagnóstico genético da América Latina, conforme o CIM do Project Farber (ABC Brasil, maio de 2026). Atua como plataforma integrada de genômica clínica — da logística de amostras à IA de interpretação de variantes.
 
-**Principais segmentos:**
-- **Exomas e painéis genéticos para doenças raras**: diagnóstico molecular de erros inatos do metabolismo, doenças neurológicas, síndromes genéticas, entre outras — core histórico da empresa.
-- **Triagem pré-natal (NIPT)**: teste não invasivo para trissomias fetais (21, 18, 13).
-- **Oncogenética**: testes hereditários (BRCA, Lynch) e perfil somático de tumores.
-- **Farmacogenômica**: testes de predição de resposta a medicamentos.
-- **Triagem neonatal ampliada**: extensão da triagem do pezinho para doenças adicionais.
-- **Citogenômica (CMA/FISH)**: análise cromossômica por microarray e FISH.
+**Principais produtos e segmentos (per CIM FY25):**
 
-**Clientes/pagadores:** Médicos especialistas (geneticistas, neurologistas, oncologistas), planos de saúde privados brasileiros (ANS), SUS via convênios específicos, pacientes particulares (out-of-pocket), indústria farmacêutica em estágio incipiente.
+**Doenças Raras e Neurologia — 70,5% da receita líquida (R$ 60,2M):**
+- Exomas (WES), genomas (WGS) e portfólio de 4.000+ testes genéticos.
+- Painéis neurológicos abrangentes. Exame mais técnico e de maior complexidade do portfólio.
+- Volume FY25: ~44.735 exames; ticket médio: R$ 1.346/exame.
 
-**Posicionamento:** Líder em genética diagnóstica no Brasil, com know-how técnico robusto, portfólio de exames mais amplo que qualquer outro laboratório local e base de dados genômicos brasileiros única. Opera em mercado de menor maturidade de reembolso que os EUA, com maior dependência de pagadores privados e out-of-pocket.
+**Core Facility (white-label para outros laboratórios) — 18,2% (R$ 15,6M):**
+- Sequenciamento NGS de alto throughput para outros laboratórios.
+- Entrega de raw data + VCF (Variant Call Format). Solução white-label.
+- Volume FY25: ~5.746 exames; ticket médio: R$ 2.707/exame.
+
+**Oncologia — 6,0% da receita líquida (R$ 5,1M):**
+- BRCA1/BRCA2, HBOC, painéis hereditários de câncer, estratificação de risco.
+- Volume FY25: ~4.873 exames; ticket médio: R$ 1.046/exame.
+- **MRD (coming)**: pipeline para 2026 via parceria exclusiva com Ultima Genomics.
+
+**SaaS — 5,4% (R$ 4,6M):**
+- Licenciamento de software (Abracadabra) e armazenamento de dados genômicos.
+- ~12.700 licenças/unidades FY25; ticket médio: R$ 361/unidade.
+
+**MRD — 0% (R$ 0, pipeline FY26):**
+- Parceria exclusiva de 5 anos com Ultima Genomics (custo 10x menor vs. padrão de mercado Illumina; custos exclusivos para Brasil e Colômbia).
+- Pacotes de surveillance: 2-pack, 4-pack e 8-pack de exames.
+- Ticket médio projetado: R$ 5.817 por exame (FY26 inicial).
+- Modelo de receita recorrente transformando diagnóstico episódico em monitoramento longitudinal.
+
+**Clientes/pagadores (por tipo de cliente, exc. pessoa física):**
+- Pharma: 26% (R$ ~20,9M) — diagnóstico + dados, programas de acesso a pacientes.
+- Laboratórios e Hospitais: 27% (R$ ~21,5M) — white-label e diagnóstico especializado.
+- Planos de Saúde: 13% (R$ ~10,4M) — >30M vidas cobertas por operadoras parceiras.
+- Entidades não-lucrativas/setor público: 28% (R$ ~21,9M) — SUS e instituições.
+- SaaS: 6% (R$ ~4,6M).
+
+**Posicionamento:** Único laboratório integrado verticalmente em genômica na América Latina, com base de dados própria de 300.000+ genomas/exomas de população não-caucasiana — o maior banco estruturado de genomas Latino-americanos do mundo. Maior contribuidor do ClinVar fora dos EUA (posição #3 global). Operações em 28 países; NPS de 95,6 (vs. média da indústria de diagnóstico no Brasil de 69,4).
 
 ---
 
@@ -89,16 +139,18 @@ A análise está organizada em oito blocos: (1) visão geral das empresas, (2) f
 | Critério | Mendelics | Natera | Guardant Health | Caris Life Sciences |
 |---|---|---|---|---|
 | **País** | Brasil | EUA | EUA | EUA |
-| **Fundação** | 2010 | 2004 | 2012 | 1993 |
-| **Status** | Privada | Pública (NTRA) | Pública (GH) | Privada |
-| **Receita anual (ref.)** | Conf. diligence | ~US$ 1,5B (2024E) | ~US$ 750M (2024E) | ~US$ 900M (est.) |
-| **Foco principal** | Doenças raras, pré-natal, onco | NIPT, MRD/ctDNA, transplante | Biópsia líquida onco, screening | Perfil molecular onco, dados |
-| **Tecnologia central** | NGS, arrays, bioquímica | cfDNA proprietário | ctDNA proprietário | Multi-ômico (DNA/RNA/prot.) |
-| **Modelo de receita** | Exames clínicos (B2B médicos) | Exames clínicos + pharma | Exames clínicos + pharma | Exames clínicos + dados/pharma |
-| **Posição nos dados** | Dados brasileiros únicos | Base NIPT/onco EUA | Base ctDNA onco EUA | Maior base multi-ômico EUA |
-| **Pagador principal** | Planos privados, OOP, SUS | Medicare, planos privados EUA | Medicare, planos privados EUA | Medicare, planos privados EUA |
-| **Margem bruta est.** | Conf. diligence | ~50–55% (2024E) | ~55–60% (2024E) | ~60%+ (est.) |
-| **EBITDA** | Conf. diligence | Negativo, melhorando | Negativo | Negativo/break-even |
+| **Fundação** | 2012 | 2003 | 2012 | 1993 |
+| **Status (mai/26)** | Privada (Series C em andamento) | Pública (NTRA) | Pública (GH) | Pública (CAI, IPO 2025) |
+| **Receita FY25** | R$ 85,5M | US$ 2.221M (est. Citi) | US$ ~1.080M (est.) | US$ 812M |
+| **Crescimento FY25** | +25% | ~+31% | ~+20% (est.) | ~+25% (est. vs FY24) |
+| **EBITDA FY25** | R$ 12M (14% mg) | (US$ 317M) adj. | (US$ ~300M) (est.) | US$ 137,7M adj. |
+| **Gross Margin FY25** | Conf. diligence | 63,1% | ~58% (est.) | 66,4% (GAAP) / 75% Q4'25 |
+| **Produto principal** | Doenças raras / exoma | Women's Health + Signatera MRD | G360 / Shield | MI Profile (CDx tissue) |
+| **MRD em FY25** | Pipeline (2026) | US$ ~830M (Signatera) | US$ ~50-80M (Reveal) | Pipeline (Caris Assure MRD) |
+| **Tecnologia core** | NGS (Illumina → Ultima) | cfDNA proprietário | ctDNA proprietário | WES/WTS (23K+ genes) |
+| **CDx aprovado FDA** | Não | Não (Breakthrough designations) | Guardant360 CDx | MI Cancer Seek (Nov 2024) |
+| **Reembolso MRD** | ANS (parcial), OOP | Medicare LCD/NCD | LDT (Reveal, sem NCD) | MolDx (em submissão) |
+| **Dados proprietários** | 300K+ genomas LatAm | Maior base MRD/NIPT EUA | Base ctDNA onco EUA | 745K+ perfis multi-omicos |
 
 ---
 
@@ -106,90 +158,103 @@ A análise está organizada em oito blocos: (1) visão geral das empresas, (2) f
 
 ### 2.1 Natera — Fontes de Receita
 
-A receita de Natera é majoritariamente clínica e proveniente de seguros, com crescimento acelerado em oncologia:
+Conforme o Citi IoC (jan/2026), a receita da Natera é quase integralmente clínica (~99% produtos):
 
-**Receita clínica de exames (>90% do total):**
-- **NIPT/Panorama**: historicamente o maior produto (~40–50% da receita). Produto com maior volume e reembolso estabelecido. Receita transacional por exame, com ticket médio em torno de US$ 600–800 (antes de ajustes). Mercado relativamente maduro, crescimento mais moderado.
-- **Signatera (MRD)**: maior vetor de crescimento atual. Usado para monitoramento de recidiva pós-tratamento em múltiplos tipos de tumor. Reembolso crescente pelo Medicare e planos privados. Ticket médio superior ao NIPT (~US$ 1.500+). Volume ainda em ramp-up, mas com expansão rápida de indicações.
-- **Carrier Screening (Horizon)**: crescimento mais lento, mercado concorrido.
-- **Renasight/Prospera**: nicho menor, transplante renal.
+**Women's Health (~54% da receita FY25E, ~US$ 1,2B):**
+- **Panorama (NIPT)**: produto mais maduro. Crescimento mais moderado dado maior penetração no mercado. ASP estável.
+- **Horizon (Carrier Screening)**: complementar ao NIPT; crescimento lento.
+- **Fetal Focus** (lançado ago/2025): novo produto emergente.
 
-**Receita pharma/pesquisa (<10% mas crescente):**
-- Parcerias com farmacêuticas para uso de Signatera como endpoint em ensaios clínicos (ex.: teste de eficácia de imunoterapia via ctDNA). Receita de serviços contratados com melhor previsibilidade e margens superiores.
+**Signatera — Oncologia/MRD (~37% da receita FY25E, ~US$ 830M):**
+- ctDNA personalizado (tumor-informed): 16 mutações clonais específicas de cada tumor.
+- Volume FY25E: ~794K testes. ASP FY24: US$ 1.050; ASP mais recente (fim 2025): US$ 1.200.
+- Indicações Medicare aprovadas: CRC (adjuvante + recidiva), breast cancer (neoadjuvante + adjuvante), MIBC, ovário, NSCLC e IO monitoring.
+- Market share >80% nos EUA (solid tumor MRD). CRC representa ~50% dos volumes; breast cancer ~25%.
+- **Latitude** (tumor-naïve, lançado 3Q25): complemento para casos sem tecido disponível — piloto inicial com "centenas de testes" por trimestre.
 
-**Características de escalabilidade:**
-- NIPT: escala bem com volume (custo marginal baixo após investimento fixo), mas preço pressionado pela concorrência e glosas.
-- Signatera: escala melhor em margem, pois é usado de forma longitudinal (múltiplos exames por paciente ao longo do acompanhamento pós-tratamento) — fator de recorrência relevante.
+**Organ Health (~8%, ~US$ 185M):**
+- Prospera (transplante renal e cardíaco): monitoramento de rejeição. Medicare coberto.
+- Renasight (nefrologia genética): risco de CKD. Nicho menor.
+- Forte crescimento double-digit historicamente.
+
+**Licensing & Other (~1%, ~US$ 15M):**
+- Plataforma Constellation (bioinformática para NIIPs/labs parceiros internacionais).
+- Potencial de expansão de modelo de licenciamento a outros produtos.
+
+**Escalabilidade:** Signatera é a fonte mais escalável: uso longitudinal (múltiplos testes por paciente por ano), ticket crescente e ASP estruturalmente melhorando com consolidação do reembolso. A lógica de recorrência (surveillance) é transformacional — cada paciente tratado de CRC é um potencial usuário recorrente por 2-5 anos.
 
 ---
 
 ### 2.2 Guardant Health — Fontes de Receita
 
-**Receita clínica de exames (~75–80% do total):**
-- **Guardant360 CDx**: perfil genômico de tumor para seleção terapêutica. Ticket médio elevado (~US$ 3.500+). Reembolso parcialmente estabelecido via Medicare e planos privados. Usado principalmente antes do início do tratamento ou em recidiva.
-- **Guardant Reveal (MRD)**: em crescimento, compete com Natera/Signatera e Foundation Medicine.
-- **Shield (CRC Screening)**: produto mais novo e de maior potencial de volume futuro. Aprovado pelo FDA em 2024 para rastreamento de CRC como alternativa à colonoscopia. Medicare ainda decidindo preço e cobertura — incerteza regulatória de curto prazo, mas TAM de rastreamento de massa é transformacional (>60M americanos elegíveis).
+*(Dados estimados — IoC específico de Guardant não disponível nesta análise. Dados parcialmente inferidos do CIM da Mendelics e conhecimento do mercado.)*
 
-**Receita de desenvolvimento farmacêutico (LUNAR Program, ~20–25%):**
-- Parcerias com farmacêuticas para uso dos dados de ctDNA em estudos de desenvolvimento clínico, seleção de pacientes, companion diagnostics e monitoramento de resposta terapêutica.
-- Receita contratada, mais previsível e com margens superiores à clínica.
+**Therapy Selection / G360 CDx (~55-60% da receita FY25E, ~US$ 600-650M):**
+- FDA CDx aprovado para múltiplas drogas. Padrão de referência em liquid biopsy para seleção terapêutica.
+- Usado antes do início do tratamento e em progressão. Ticket: ~US$ 3.500.
 
-**Características de escalabilidade:**
-- Shield é o produto com maior potencial de escala de volume (rastreamento populacional), mas exige conquista de cobertura pelo Medicare para viabilidade econômica — dependência regulatória crítica.
-- Guardant360 tem ticket alto mas volume limitado (requer indicação médica específica em câncer ativo).
-- LUNAR tem margem superior e não depende de volume de exames.
+**Shield (CRC Screening, ~15-20% e crescendo):**
+- FDA aprovado em 2024 como screening test para CRC.
+- Cobertura Medicare em negociação — incerteza de curto prazo mas TAM de rastreamento é transformacional.
+- Produto de marketing direto ao paciente (DTC) e via gastroenterologistas.
+
+**LUNAR / Pharma R&D (~15-20%):**
+- Parcerias com farmacêuticas para uso de dados de ctDNA em ensaios clínicos.
+- Maior previsibilidade e margem superior à receita clínica.
+
+**MRD — Guardant Reveal (~5-7%, early stage):**
+- LDT blood-based para MRD. Sem NCD Medicare aprovado. Menor market share vs. Signatera.
 
 ---
 
 ### 2.3 Caris Life Sciences — Fontes de Receita
 
-**Receita clínica de exames (~60–70% estimado):**
-- **CMI (perfil molecular de tumor)**: exame mais abrangente do mercado, combinando análise de DNA, RNA e expressão proteica. Ticket elevado (~US$ 3.000–5.000). Menos dependente de um único pagador. Adotado por grandes centros oncológicos.
+Conforme o Goldman Sachs IoC (abr/2026), breakdown FY25 confirmado:
 
-**Receita de dados e plataformas (~30–40% estimado):**
-- **CODEai / Real-World Evidence**: acesso ao banco de dados com >300K perfis moleculares completos para farmacêuticas, bioinformática clínica e geração de evidências.
-- **Treo / Bioinformatics**: licenciamento de plataforma para análise de dados genômicos.
-- **Companion Diagnostics (CDx)**: desenvolvimento de CDx para novas drogas oncológicas — receita de parceria com potencial de milestone/royalty.
+**Tissue Molecular Profiling — 84% da receita (US$ ~682M):**
+- **MI Cancer Seek (CDx FDA-aprovado)**: ASP de US$ 8.455 (vs. LDT anterior US$ 3.500). Aprovado em nov/2024. Reembolso Medicare via NCD 90.2 — o mesmo NCD que cobre outros NGS CDx.
+- **MI Tumor Seek Hybrid (LDT)**: ASP de US$ 3.500 (MolDX). Fallback para amostras com < 50ng DNA.
+- ASP médio tissue FY25: US$ 4.026 (vs. US$ 2.198 em FY24, +83%).
+- Volume de profiling crescendo >20% YoY.
 
-**Características de escalabilidade:**
-- A receita de dados é altamente escalável e tem margem substancialmente superior à de exames clínicos.
-- O CDx tem potencial de receita recorrente (royalties por teste companheiro aprovado junto a uma droga).
-- Esse mix de receita mais diversificado é um dos principais argumentos de valuation da Caris.
+**Liquid Profiling (Caris Assure) — 10% da receita (US$ ~81M):**
+- LDT para Therapy Selection com WES/WTS (plataforma diferenciada).
+- ASP: US$ 1.651 (FY24) → US$ 2.517 (FY25), +52% de uplift.
+- Cobertura Medicare via MolDX: US$ 3.649.
+- **MRD via Caris Assure**: aplicação em desenvolvimento — submissão ao MolDx em andamento para cobertura e pricing de MRD/monitoring.
+
+**Pharma R&D Services — 6% da receita (US$ ~49M):**
+- Caris Strategic Data (66% do segmento): licenciamento do banco de dados (>745K perfis, >6,5M testes, 100+ parcerias biopharma).
+- Core Biopharma Services (24%): profiling em ensaios clínicos, CDx development.
+- Caris Discovery (9%): identificação de alvos via ADAPT platform + datasets.
+- Gross margin deste segmento: 77% (vs. 65,8% do molecular profiling) — maior qualidade de margem.
+
+**MRD em Caris — FY25: ZERO receita específica de MRD.**
+A Caris Assure usada em FY25 é para Therapy Selection. O MRD (Caris Assure MRD) é pipeline para 2026, com dados sendo submetidos ao MolDx. A Caris não reporta MRD como linha de receita separada em FY25.
 
 ---
 
 ### 2.4 Mendelics — Fontes de Receita
 
-*(Baseado em informações públicas disponíveis; dados financeiros detalhados devem ser confirmados em diligence)*
+Conforme o modelo financeiro e CIM (dados FY25):
 
-**Receita clínica de exames (estimativa: >95% do total):**
-- **Exomas e painéis para doenças raras**: produto mais técnico e de maior valor agregado. Exames solicitados por geneticistas, neurologistas, pediatras. Ticket elevado no contexto brasileiro (R$ 2.000–8.000+ por exame, dependendo da complexidade).
-- **NIPT**: mercado pré-natal, solicitado por obstetras. Ticket menor que doenças raras, maior volume potencial.
-- **Oncogenética**: BRCA, Lynch e outros genes de predisposição hereditária. Volume crescente com penetração da oncologia de precisão no Brasil.
-- **Farmacogenômica**: nicho ainda incipiente no Brasil.
-- **Triagem neonatal ampliada**: modelo B2G (governo) e B2B (hospitais/maternidades), com lógica de volume e escala.
-
-**Receita de parcerias/pesquisa:**
-- Ainda incipiente no Brasil. Potencial futuro com a indústria farmacêutica global que busca dados genômicos de populações sub-representadas (ex.: população brasileira com alta miscigenação genética).
-
-**Diferenças estruturais vs. comps:**
-- Mix de receita mais concentrado em exames clínicos, sem a componente de pharma/dados significativa que eleva margens e valuations dos comps.
-- Receita mais dependente de planos de saúde privados e out-of-pocket, sem a escala de cobertura Medicare que os comps americanos possuem.
-- Potencial de receita pública via SUS existe, mas os prazos de recebimento, os processos de incorporação (CONITEC) e os preços praticados tornam essa fonte menos atrativa no curto prazo.
-
----
-
-### Tabela Comparativa — Fontes de Receita
-
-| Fonte de Receita | Mendelics | Natera | Guardant Health | Caris |
+| Segmento | Receita Líquida (R$ 000) | % da Receita | Volume (# exames) | Ticket Médio |
 |---|---|---|---|---|
-| **Exames diagnósticos clínicos** | >95% | ~90% | ~75% | ~65% |
-| **Parcerias pharma / RWE** | Incipiente | ~10% | ~20–25% | ~30–35% |
-| **Dados / plataforma / CDx** | Não materializado | Não significativo | LUNAR Program | CODEai / Treo |
-| **Receita recorrente por paciente** | Baixa (doenças raras) | Moderada (Signatera) | Moderada (Reveal) | Moderada |
-| **Dependência de um produto** | Doenças raras | NIPT / Signatera | G360 / Shield | CMI |
-| **Reembolso estruturado** | Parcial (ANS, SUS) | Sim (Medicare) | Sim (Medicare) | Sim (Medicare) |
-| **Out-of-pocket relevante** | Alta | Baixa | Baixa | Baixa |
+| Doenças Raras & Neurologia | 60.218 | 70,5% | 44.735 | R$ 1.346 |
+| Core Facility (white-label) | 15.553 | 18,2% | 5.746 | R$ 2.707 |
+| Oncologia | 5.096 | 6,0% | 4.873 | R$ 1.046 |
+| SaaS | 4.589 | 5,4% | 12.700 unidades | R$ 361 |
+| **MRD** | **0** | **0%** | **0** | **Pipeline 2026** |
+| **Total** | **85.456** | **100%** | **~55.000** | **R$ 1.554 médio** |
+
+**Receita por tipo de cliente (exc. pessoa física, FY25):**
+- Entidades não-lucrativas / Setor Público: 28% (R$ ~21,9M)
+- Laboratórios e Hospitais (white-label + diagnóstico): 27% (R$ ~21,5M)
+- Pharma: 26% (R$ ~20,9M) — diagnóstico + dados + acesso a pacientes
+- Planos de Saúde: 13% (R$ ~10,4M)
+- SaaS/Dados: 6% (R$ ~4,6M)
+
+**Receita internacional:** 16% da receita em FY25 (R$ ~15,1M), gerada a partir de 80 clientes internacionais (laboratórios e pharma em 28 países). Crescimento consistente de 1% (2020) → 16% (2025) de participação no total.
 
 ---
 
@@ -197,241 +262,174 @@ A receita de Natera é majoritariamente clínica e proveniente de seguros, com c
 
 ### 3.1 Componentes do COGS em Genômica Diagnóstica
 
-O COGS das empresas de genômica diagnóstica é composto por elementos de natureza distinta, com diferentes dinâmicas de escala:
+O COGS das empresas de genômica diagnóstica possui elementos com dinâmicas distintas de escala:
 
-**a) Reagentes, kits e consumíveis de sequenciamento**
-O maior item de custo variável. O sequenciamento de nova geração (NGS) é dominado pelos equipamentos da Illumina (sequenciadores) e pelos kits de preparação de biblioteca e reagentes de corrida. O custo por gigabase de sequenciamento caiu ~10.000x nos últimos 15 anos, mas os reagentes permanecem relevantes no COGS de exames de alta profundidade (ex.: ctDNA, que requer cobertura muito elevada para detectar variantes raras em baixa frequência alélica). Para exomes e painéis diagnósticos, o custo de reagentes é mais padronizado.
+**a) Reagentes, kits e sequenciamento**
+O maior item de custo variável. Para Caris (WES/WTS abrangente), o custo por exame é estruturalmente mais alto por exame do que painéis direcionados, mas entrega valor diagnóstico muito superior. O MI Cancer Seek (CDx) com reimbursement de US$ 8.455 gera margem bruta superior mesmo com custo de exame mais alto. O Signatera (Natera) requer cobertura de sequenciamento muito profunda para detectar mutações em frequências de 0,01-0,1% — custo por exame elevado, mas ASP >US$ 1.000 justifica economicamente.
 
-**b) Depreciação e amortização de equipamentos**
-Sequenciadores de alto throughput (Illumina NovaSeq, NextSeq) têm custo de capital elevado (US$ 500K–1M+ por equipamento). A depreciação entra no COGS (ou abaixo, dependendo da política contábil). Empresas em escala já possuem capacidade instalada, enquanto empresas em crescimento ainda carregam subutilização.
+Para **Mendelics**, o custo de sequenciamento é o principal item de COGS. A parceria com Ultima Genomics (10x mais barato que Illumina) é uma alavanca crítica de compressão de COGS, particularmente para o produto MRD de alta profundidade. O modelo financeiro mostra custo unitário de sequenciamento para Rare Diseases em R$ 460/exame em FY25 (vs. ticket de R$ 1.346 = ~34% de COGS só em sequenciamento antes de outros custos).
 
-**c) Mão de obra laboratorial**
-Biólogos, geneticistas, bioinformatas, técnicos de laboratório. Em empresas de genômica clínica, há uma camada de profissionais médicos envolvida na interpretação de laudos (especialmente para exames complexos como exoma). Esse custo tende a ser relativamente fixo no curto prazo.
+**b) Mão de obra técnica e de interpretação**
+Para exames de alta complexidade (exoma completo para doenças raras, perfil multi-omico da Caris), a interpretação clínica por geneticistas médicos é um componente relevante de COGS. O Abracadabra (AI da Mendelics) automatiza parte desta interpretação — desacoplando crescimento de receita de crescimento de headcount técnico. Caris usa GPSai e FOLFIRSTai de forma análoga.
 
-**d) Bioinformática e processamento de dados**
-Custo de servidores, nuvem (AWS, GCP), pipelines de análise de variantes e bancos de dados de referência. Custo semivariável — cresce com volume, mas beneficia de economias de escala em infraestrutura.
+**c) Bioinformática e infraestrutura de dados**
+Custo semivariável — cresce com volume mas beneficia de economias de escala em nuvem. Para Caris (>13 quadrilhões de datapoints), esse custo foi absorvido na estrutura existente.
 
-**e) Logística de coleta e transporte de amostras**
-Coleta (flebotomia, kits de envio de saliva/swab/sangue), transporte refrigerado e processamento pré-analítico. Nos EUA, Natera e Guardant operam com kits de coleta em casa (DTC ou via médico), o que gera custo logístico relevante mas também facilita o acesso.
+**d) Logística de amostras**
+Para Mendelics: 80% das amostras são de sangue coletadas por parceiros B2B (hospitais, clínicas oncológicas, laboratórios). Swabs a temperatura ambiente (20% do volume) eliminam custo de cold-chain. 90% do volume é B2B — logística centralizada em SP.
 
-**f) Controle de qualidade e validação**
-Amostras de controle, reprocessamentos, e custo de validação interlaboratorial — componente obrigatório de qualidade em diagnóstico molecular certificado (CAP/CLIA nos EUA, ANVISA no Brasil).
+### 3.2 Benchmarking de Gross Margin FY25
 
----
-
-### 3.2 Benchmarking de Gross Margin
-
-| Empresa | Gross Margin (2023/24E) | Trajetória | Comentário |
+| Empresa | Gross Margin FY25 | COGS/Revenue | Comentário |
 |---|---|---|---|
-| **Natera** | ~50–56% | Melhorando (+5–8pp/ano) | Pressão histórica de glosas NIPT; Signatera com melhor margem |
-| **Guardant Health** | ~56–62% | Estável | Margens melhoram com cobertura Shield/Medicare |
-| **Caris Life Sciences** | ~60–65% (est.) | Estável a melhorando | Maior componente de dados eleva margem |
-| **Mendelics** | Conf. diligence | Conf. diligence | Estimativa: 40–55% (doenças raras mais altas; NIPT mais pressionado) |
+| **Caris** | 66,4% (GAAP) / 75% (Q4'25) | 33,6% | Uplift pelo CDx reimbursement ($8.455 vs $3.500 LDT) |
+| **Natera** | 63,1% | 36,9% | Melhora contínua; Signatera com GM superior a Women's Health |
+| **Guardant Health** | ~58% (est.) | ~42% | Shield em ramp-up pressiona mix; LDTs com menor reimbursement |
+| **Mendelics** | *Conf. diligence* | *Conf. diligence* | Custo de sequenciamento ~34% da receita em Rare Diseases (base) |
 
-*Nota: para Mendelics, estimar a margem bruta por linha de teste é crítico em diligence.*
+*Nota: Para Mendelics, a margem bruta por linha de produto é uma pergunta central de diligence. O custo de sequenciamento projetado no modelo financeiro (~R$ 29,6M em FY25 = 34,6% da receita) representa apenas o COGS de sequenciamento — outros custos laboratoriais, mão de obra, logística e overhead devem ser confirmados.*
 
----
+### 3.3 Ganhos de Escala e Alavancagem de COGS
 
-### 3.3 Por Que a Margem Bruta Pode Ser Pressionada
+O modelo financeiro de Mendelics projeta redução real do custo unitário de sequenciamento:
+- Rare Diseases: R$ 517/exame (FY23) → R$ 460/exame (FY25) → R$ 413/exame (FY26+, real terms)
+- Core Facility: R$ 2.600/exame (FY23) → R$ 2.707/exame (FY25, ticket maior = custo maior per sample)
+- MRD (projetado FY26): R$ 5.817 ticket vs. custo de sequenciamento em escala
 
-**1. Custo de sequenciamento elevado para produtos de alto desempenho**
-Testes como Signatera (ctDNA para MRD) e Guardant360 requerem cobertura de sequenciamento de 10.000–50.000x para detectar mutações em frequências alélicas de 0,01–0,1%. Isso implica custo de sequenciamento por exame substancialmente superior ao de um exoma diagnóstico padrão (20–100x de cobertura).
-
-**2. Subaproveitamento de capacidade instalada**
-Empresas em fase de ramp-up têm altos custos fixos laboratoriais diluídos por menor volume. A margem melhora de forma significativa à medida que o volume cresce (alavancagem operacional).
-
-**3. Glosas e ajustes de reembolso**
-Nos EUA, a diferença entre o preço cobrado e o valor efetivamente recebido dos planos de saúde (net revenue realization) pode ser de 50–70% do preço bruto. Natera reporta "revenue per test" como métrica-chave, que reflete o ajuste após glosas e ajustes. Esse é um dos maiores riscos de modelo financeiro no setor.
-
-**4. Exames de alta complexidade com laudos médicos**
-Para doenças raras e genética clínica complexa, o laudo requer interpretação por médico geneticista ou especialista — custo que não escala linearmente com volume e pressiona COGS de produtos de baixo volume e alta complexidade.
-
-**5. Integração vertical imperfeita**
-Empresas que dependem de plataformas de terceiros (ex.: Illumina para sequenciamento) ficam expostas a aumentos de preço de fornecedores ou condições contratuais restritivas.
-
----
-
-### 3.4 Perspectivas de Ganho de Escala
-
-A grande tese de melhora de COGS no setor é a **alavancagem operacional**: o custo fixo (infraestrutura laboratorial, equipamentos, bioinformática, pessoal) diluído por maior volume de exames gera melhora de margem bruta de forma não linear. Natera demonstrou isso concretamente — a margem bruta saiu de ~40% em 2020 para ~55% em 2024, essencialmente via alavancagem de volume e melhora de mix (maior proporção de Signatera, que tem custo por exame menor relativo ao preço recebido).
-
-Para Mendelics, as mesmas dinâmicas se aplicam: a capacidade laboratorial instalada pode processar volume incremental com custo marginal relevantemente inferior ao custo médio — desde que o volume seja captado. A pergunta de diligence central é: **qual é a utilização atual da capacidade instalada e qual é o break-even operacional por linha de exame?**
+A parceria Ultima Genomics é o catalisador principal de compressão de custo para MRD: custo de sequenciamento de MRD a ~1/3 do custo padrão de mercado. Isso muda fundamentalmente a economia do produto MRD, que requer sequenciamento de altíssima profundidade (ctDNA em frequências < 0,1%).
 
 ---
 
 ## 4. SG&A e Despesas Operacionais
 
-### 4.1 Natera — SG&A
+### 4.1 Benchmarking de SG&A FY25
 
-Historicamente, Natera gasta ~50–60% da receita em SG&A, com melhora progressiva. Os principais componentes:
+| Empresa | SG&A FY25 | % da Receita | Comentário |
+|---|---|---|---|
+| **Caris** | US$ 392,5M | 48,3% | Prep. para Shield/MCED; múltiplos lançamentos; força de vendas para oncologistas |
+| **Natera** | ~US$ 1,2B (est.) | ~54% | Força de vendas para obstetras + oncologistas; billing Signatera; expansão Japão |
+| **Guardant Health** | ~US$ 700M (est.) | ~65% | Shield requer alcance a gastroenterologistas/PCP — base muito mais ampla; LUNAR BD team |
+| **Mendelics** | *Conf. diligence* | *Conf. diligence* | Time comercial: 42 operadores Brasil + 8 LatAm + 8 pharma (per CIM) |
 
-- **Força de vendas e representantes médicos**: time grande de vendas que chama em consultórios de obstetras (para NIPT) e oncologistas (para Signatera). Custo elevado de CAC (custo de aquisição de prescritores) com ciclo de adoção lento.
-- **Time de reembolso e acesso a pagadores**: especialistas em medical billing, codificação, apelação de glosas, negociação com planos de saúde e Medicare — função crítica que consome recursos significativos.
-- **Educação médica e evidências clínicas**: publicação de estudos clínicos, apresentações em congressos, suporte a guidelines — necessário para que planos de saúde incorporem cobertura dos testes.
-- **Marketing direto ao consumidor (DTC)**: específico para alguns produtos como Shield.
-- **Infraestrutura administrativa e legal**: companhia pública com obrigações de SEC reporting, compliance regulatório FDA/CLIA, e contencioso de patentes.
+### 4.2 Por Que SG&A É Estruturalmente Elevado
 
-### 4.2 Guardant Health — SG&A
+O SG&A elevado no setor reflete cinco dinâmicas estruturais — todas presentes também para Mendelics:
 
-Guardant possui SG&A ainda mais elevado como % da receita, refletindo:
+**1. Criação de demanda médica (não captura)**
+Médicos no Brasil não têm um reflexo automático de solicitar exomas ou MRD — é preciso educação ativa. Mendelics possui 22.630 médicos prescritores ativos e investe continuamente em marketing científico, congressos, publicações em high-impact journals (+311 publicações do time científico).
 
-- **Múltiplos lançamentos simultâneos**: preparação comercial para Shield (novo produto com mercado de massa) requer time de vendas para gastroenterologistas e atenção primária — base muito maior de prescritores que a oncologia pura.
-- **Programa LUNAR**: time de business development para parcerias farmacêuticas.
-- **Regulatório e FDA**: Shield passou por processo de aprovação FDA (PMA), com custo substancial de validação clínica e regulatório.
-- **Expansão geográfica internacional**: custo de entrada em mercados fora dos EUA.
+**2. Ciclo de reembolso longo**
+Nos EUA: submissão ao MolDx → NCD → cobertura de planos privados — processo de 3-5 anos. No Brasil: processo de incorporação via ANS e CONITEC + litigiosidade judicial como canal alternativo. Para Mendelics, o rol da ANS já cobre 47 doenças genéticas (por regulação de 2014 e atualização de 2021 para 40+ síndromes), mas a maioria dos exames avançados ainda depende de negociação individual ou OOP.
 
-### 4.3 Por Que SG&A É Estruturalmente Elevado no Setor
+**3. Billing e faturamento complexo**
+Nos EUA (Caris, Natera), o gap entre preço cobrado e reimbursement efetivo é de 50-70% do preço bruto antes de ajustes. No Brasil, glosagem por operadoras é rotineira, especialmente para exames fora do rol. Ambos os contextos exigem times dedicados de medical billing e appeals.
 
-O SG&A elevado não é ineficiência — é um requisito estrutural do modelo de negócio por cinco razões:
+**4. Expansão de indicações = re-educação**
+Cada nova indicação clínica (novo tipo de tumor para Signatera, nova doença rara para Mendelics, novo tumor para o Caris CDx) requer nova fase de educação médica, nova validação clínica e novo ciclo de negociação com pagadores.
 
-**1. Criação de demanda, não captura**
-Diferentemente de um produto de prateleira, um novo teste genômico não tem demanda existente. O médico precisa ser educado sobre: (a) a existência do teste, (b) em quais pacientes indicá-lo, (c) como interpretar o resultado e (d) como convencer o plano de saúde a cobrir. Esse processo leva 18–36 meses por prescritor.
-
-**2. Fragmentação da base de prescritores**
-Natera e Guardant não vendem para hospitais — vendem para médicos individuais (oncologistas, obstetras), que são dezenas de milhares nos EUA. A cobertura dessa base exige equipe de vendas ampla.
-
-**3. Ciclo de reembolso longo e complexo**
-A jornada de um novo teste genômico até reembolso estabelecido pode ser:
-- Publicação de estudos de validação clínica;
-- Submissão ao Medicare/ADLT (Advanced Diagnostic Laboratory Test);
-- Cobertura por políticas de planos privados;
-- Aprovação de codes de reembolso (CPT codes).
-Todo esse processo requer time especializado em medical policy e pode levar 3–5 anos.
-
-**4. Billing e faturamento complexo**
-O ciclo de revenue recognition em laboratórios de diagnóstico especializado é complexo: a empresa realiza o exame antes de saber se receberá — e se receberá quanto — do pagador. Glosas, apelações e negociações pós-faturamento são rotina e exigem infraestrutura de billing dedicada.
-
-**5. Expansão de indicações e linhas de produto**
-Cada novo tipo de tumor coberto pelo Signatera ou nova indicação clínica do Guardant360 requer nova fase de educação médica, novos estudos de validação e nova rodada de negociação com pagadores.
-
----
-
-### 4.4 Mendelics — Considerações de SG&A
-
-No contexto brasileiro, o SG&A de Mendelics enfrenta dinâmicas diferentes mas igualmente desafiadoras:
-
-- **Relação médica e educação de prescritores**: mercado ainda em formação para genômica clínica no Brasil. Número de médicos prescritores de genética diagnóstica avançada é menor que nos EUA, mas a base de especialistas está crescendo com a expansão de cursos e residências em genética médica.
-- **Acesso a planos de saúde**: a ANS regula o rol de procedimentos obrigatórios, mas muitos exames genéticos avançados ainda são solicitados como negativa técnica ou fora do rol, criando litigiosidade e custo de billing.
-- **Out-of-pocket como canal**: maior dependência de pagamento direto pelo paciente reduz o custo de billing mas limita o mercado endereçável.
-- **Expansão geográfica nacional**: Brasil é um país continental, e a concentração laboratorial em SP pode limitar o alcance sem investimento em logística ou parcerias regionais.
-
-*Dados de SG&A da Mendelics devem ser confirmados em diligence — incluindo a composição entre força comercial, custos de acesso e overhead administrativo.*
+**5. Gestão de canais e network effect**
+Mendelics possui time comercial de 58 pessoas (8 pharma, 42 Brasil, 8 LatAm) e opera via funnel digital multi-canal (congressos científicos, symposia, YouTube científico, e-mail marketing). O NPS de 95,6 e a base de 22.630+ prescritores é o resultado de >12 anos de investimento relacional — ativo de difícil replicação.
 
 ---
 
 ## 5. EBITDA e Rentabilidade
 
-### 5.1 Por Que Empresas com Receita Elevada Têm EBITDA Negativo
+### 5.1 Dados de EBITDA FY25 — Comparativo
 
-A aparente contradição entre receita relevante e EBITDA negativo é, na realidade, uma **escolha deliberada de alocação de capital** — e não evidência de modelo de negócio estruturalmente inviável. Os fatores são:
-
-**a) Investimento em P&D como vantagem competitiva sustentável**
-Natera e Guardant investem 20–30% da receita em P&D. Esse investimento não gera retorno no curto prazo, mas é o que cria a próxima geração de testes, melhora a sensibilidade/especificidade dos existentes e gera as publicações clínicas que embasam a cobertura de pagadores. Empresas que cortam P&D para atingir breakeven mais rápido frequentemente perdem posição competitiva.
-
-**b) SG&A como investimento em market share futuro**
-Conforme detalhado na Seção 4, o SG&A atual é investimento na base de prescritores e cobertura de pagadores que gerará receita nos próximos 5–10 anos. A lógica é similar ao modelo de SaaS: CAC alto no presente para LTV elevado no futuro.
-
-**c) Ramp-up de novos produtos com estrutura de custo fixa**
-Quando Natera lança Signatera ou Guardant lança Shield, o custo estrutural (validação, força de vendas, billing, P&D residual) já existe antes da receita. Os primeiros 12–24 meses de um novo produto são destrutivos de EBITDA — mas necessários para capturar o mercado.
-
-**d) Timing de reembolso**
-Um exame pode ser realizado meses antes do pagamento ser efetivado pelo pagador. O intervalo entre prestação do serviço e recebimento (DAV — dias a receber) é relevante e afeta geração de caixa mesmo com receita reconhecida.
-
-**e) Complexidade de billing e taxa de glosa**
-Em anos de menor maturidade de cobertura, as taxas de glosa (denial rates) podem ser de 15–30%. Conforme o reembolso se consolida e os codes CPT se estabelecem, a taxa de glosa cai e a net revenue realization melhora — mas isso leva anos.
-
----
-
-### 5.2 Unit Economics vs. Investimento Deliberado
-
-A distinção crucial para um investidor de PE é: **o EBITDA negativo reflete unit economics ruins ou é resultado de reinvestimento deliberado em crescimento?**
-
-Os dados disponíveis dos comps americanos sugerem que se trata de reinvestimento deliberado:
-
-- **Natera**: a contribuição por exame (contribution margin por teste) é positiva e crescente. O EBITDA consolidado foi negativo por anos, mas o tracking de gross margin por produto mostra economias de unidade saudáveis. A empresa atingiu EBITDA próximo ao breakeven em 2024 e projeta EBITDA positivo a partir de 2025.
-- **Guardant Health**: gross margin >55% indica que o exame em si é lucrativo. A perda de EBITDA decorre de SG&A e P&D elevados — escolha de reinvestimento, não de modelo ineficiente.
-
-Para Mendelics, a mesma análise deve ser feita em diligence: **qual é a margem de contribuição por exame por linha de produto?** Se os unit economics são positivos mas o EBITDA é pressionado por investimento em crescimento, o perfil é favorável. Se a margem de contribuição por exame é negativa ou muito estreita, o modelo tem um problema estrutural diferente.
-
----
-
-### 5.3 Trajetória de Rentabilidade dos Comps
-
-| Empresa | EBITDA 2021 | EBITDA 2022 | EBITDA 2023 | EBITDA 2024E | Expectativa |
+| Empresa | Receita FY25 | EBITDA FY25 | EBITDA Margin | Gross Margin | Trajetória |
 |---|---|---|---|---|---|
-| **Natera** | ~(US$700M) | ~(US$600M) | ~(US$400M) | ~(US$100-150M) | Breakeven 2025 |
-| **Guardant Health** | ~(US$350M) | ~(US$400M) | ~(US$350M) | ~(US$250M) | Breakeven 2026–27 |
-| **Caris** | N/D | N/D | N/D | N/D | Próximo breakeven (est.) |
+| **Caris** | US$ 812M | US$ 137,7M adj. / US$ 67,7M GAAP | 17% adj. | 66,4% | ✅ Positivo; FCF também positivo em FY25 |
+| **Natera** | US$ 2.221M (E) | (US$ 317M) adj. | -14,3% | 63,1% | Negativo; breakeven em FY27E |
+| **Guardant** | ~US$ 1.080M (E) | (~US$ 300M) (E) | ~-28% | ~58% | Negativo; Shield em ramp-up |
+| **Mendelics** | R$ 85,5M | R$ 12M | 14,1% | Conf. diligence | Positivo; crescimento moderado |
 
-*Fonte: reportes públicos de Natera e Guardant; Caris baseado em estimativas de mercado. Números aproximados para fins de análise.*
+*Nota: Mendelics já apresenta EBITDA positivo — comparável à Caris que é o comp mais maduro. Contexto diferente: Mendelics não está investindo agressivamente em lançamentos de alto custo como os comps americanos.*
 
-A trajetória de melhora de EBITDA dos comps é uma prova do conceito: à medida que o volume escala e a cobertura de pagadores se consolida, a alavancagem operacional produz melhora de EBITDA de forma não linear.
+### 5.2 Caris: A Prova de Conceito de EBITDA Positivo
+
+O Goldman Sachs IoC destaca que Caris atingir EBITDA positivo e FCF positivo em FY25 é um milestone raro no setor. O motor foi a aprovação do MI Cancer Seek como CDx em novembro de 2024:
+
+- Uplift de ASP tissue: US$ 2.198 (FY24) → US$ 4.026 (FY25), +83%
+- Gross margin expansion: +2.300bps no ano (de ~43% para 66%)
+- Volume crescendo >20% simultaneamente
+
+Essa dinâmica ilustra com precisão a teoria de alavancagem operacional do setor: quando o reembolso se consolida (aqui, via FDA PMA + NCD) e o volume cresce, a margem melhora de forma não-linear.
+
+**Implicação para Mendelics**: a obtenção de cobertura estrutural por ANS para os produtos principais e a escala via MRD com Ultima Genomics são os análogos brasileiros do CDx approval da Caris.
+
+### 5.3 Natera: EBITDA Negativo como Investimento Deliberado
+
+Per Citi IoC, a Natera apresenta EBITDA adj. de -US$ 317M em FY25E apesar de US$ 2,2B de receita e 63% de gross margin. Isso representa uma "escolha deliberada" explicada por:
+
+- **R&D intenso**: validação de Signatera em novos tipos de tumor, CRC blood-based screening (FIND trial, ~17.500 participantes planejados), Latitude (tumor-naïve MRD), Altera (Therapy Selection).
+- **SG&A crescente**: lançamento de Signatera Japan (2027 target), time de reembolso para cada nova indicação Medicare, Constellation licensing.
+- **Billing complexity**: cada nova indicação Medicare requer novo LCD/NCD submission + timeline de implementação.
+
+O caminho para EBITDA positivo está modelado no Citi IoC: FY27E EBITDA adj. = +US$ 39M, implicando break-even estrutural com a receita de Signatera continuando a crescer (+30-35%/ano) enquanto as despesas crescem mais lentamente.
+
+### 5.4 Mendelics: EBITDA Positivo, Mas em Fase Pré-MRD
+
+Mendelics já apresenta EBITDA positivo (R$ 12M, 14,1% de margem) — o que a distingue de todos os comps americanos em termos de rentabilidade corrente. Isso reflete:
+- Modelo operacional enxuto (150 funcionários, ~R$ 85M de receita).
+- Baixo investimento em SG&A para novos lançamentos vs. comps americanos.
+- Ausência de R&D de grande escala para validações clínicas globais.
+
+**O trade-off**: ao não investir agressivamente em crescimento, a Mendelics preserva EBITDA mas cresce a +25%/ano vs. 30-57%/ano dos comps. O investimento no MRD via Ultima Genomics muda esse perfil: a projeção do modelo financeiro mostra receita total de R$ 107M em 2026E (+25%) com EBITDA de R$ 20M (+67%) — ainda conservadora dado o potencial do MRD.
 
 ---
 
 ## 6. Valuation e Múltiplos
 
-### 6.1 Panorama de Valuation dos Comps
+### 6.1 Panorama de Valuation dos Comps (mai/2026)
 
-| Empresa | Market Cap (ref. 2024) | Receita LTM | EV/Revenue | EV/EBITDA | Múltiplo de crescimento |
-|---|---|---|---|---|---|
-| **Natera** | ~US$ 20–25B | ~US$ 1,4B | ~14–18x | Negativo | Revenue growing ~30%/ano |
-| **Guardant Health** | ~US$ 5–7B | ~US$ 700M | ~7–10x | Negativo | Revenue growing ~20–25%/ano |
-| **Caris Life Sciences** | N/D (privada) | ~US$ 900M est. | 10–15x (est.) | Negativo a breakeven | Revenue growing ~25%/ano |
+| Empresa | Market Cap (ref.) | Receita FY25 | EV/Revenue FY25 | EV/Revenue FY26E | EBITDA | Rating Analista |
+|---|---|---|---|---|---|---|
+| **Natera** | ~US$ 34,6B (jan/26) | US$ 2.221M (E) | ~15x | ~10x | Negativo | Buy (Citi, TP US$ 300) |
+| **Guardant** | ~US$ 6-8B | ~US$ 1.080M (E) | ~6-8x | ~5-6x | Negativo | — |
+| **Caris** | US$ 5,3B (abr/26) | US$ 812M | ~5,6x (EV/Sales) | 2,5x (EV/Sales GS est.) | US$ 137,7M adj. | Buy (GS, TP US$ 27, upside 51%) |
 
-*Nota: múltiplos variam conforme condições de mercado. Usar como referência relativa, não absoluta.*
+*Nota: Caris estava sendo negociada a US$ 17,88 em abril de 2026 com target de US$ 27 pelo GS. O CIM usa EV/Sales de 9,4x para Guardant FY26E e 10,2x para Natera FY26E — referências para comparação com Mendelics.*
 
----
+### 6.2 Por Que os Múltiplos São Elevados com EBITDA Negativo
 
-### 6.2 Por Que Múltiplos São Elevados Apesar de EBITDA Negativo
+**1. TAM enorme e em expansão:**
+- Natera: TAM oncológico de US$ 50B (Citi), sendo MRD ~US$ 15-20B e Early Detection ~US$ 30B.
+- Caris: estima TAM MCED de 121,5M pacientes nos EUA (45-75 anos).
+- Guardant: Screening CRC sozinho tem TAM de 60M+ americanos elegíveis.
+- Mendelics: TAM Brasil de R$ 9B (Grand View Research, per CIM), crescendo 18%/ano.
 
-O valuation elevado com EBITDA negativo é racional — não especulativo — quando os seguintes fatores estão presentes:
+**2. Crescimento de receita de 20-57% ao ano:**
+Um EV de 15x receita sobre empresa crescendo 30%/ano equivale a ~7x receita de 2 anos e ~4x receita de 4 anos — muito mais razoável como múltiplo forward.
 
-**1. TAM (Total Addressable Market) grande e em expansão**
-- Oncologia de precisão: >1,9M novos casos de câncer/ano nos EUA; testes genômicos em todos os pontos da jornada oncológica (diagnóstico, MRD, recidiva, screening).
-- NIPT: ~3,6M nascimentos/ano nos EUA; penetração ainda crescendo.
-- Rastreamento de câncer (Shield): >60M americanos elegíveis para rastreamento de CRC — mercado transformacional se a cobertura do Medicare for confirmada.
-- Mendelics tem TAM menor em absoluto (Brasil ~215M hab., menor capacidade de pagamento), mas a penetração de testes genéticos é muito baixa, sugerindo crescimento de vários anos à frente.
+**3. Potencial de margem futura comprovado pelo caso Caris:**
+O caso Caris é a prova mais recente: empresa que estava em EBITDA negativo em FY24 atingiu 66% de gross margin e EBITDA positivo em FY25 via consolidação de reembolso. O mesmo caminho existe para Natera (FY27E breakeven per Citi) e, em prazo mais longo, para Guardant.
 
-**2. Crescimento de receita elevado e visível**
-Empresas com receita crescendo 25–35% ao ano justificam múltiplos de receita elevados porque o denominador (receita futura) é muito maior que o denominador atual. Um múltiplo de 15x receita atual sobre empresa crescendo 30%/ano é equivalente a ~7x a receita de 2 anos e ~4x a receita de 4 anos.
+**4. Dados genômicos como ativo crescente:**
+- Caris: >745K perfis moleculares completos multi-omicos + 100+ parcerias biopharma.
+- Natera: base de ctDNA e cfDNA das maiores do mundo.
+- Guardant: maior base de ctDNA liquid biopsy.
+- Mendelics: 300K+ genomas LatAm, o maior banco não-caucasiano estruturado do mundo.
 
-**3. Potencial de margem futura com escala (path to profitability)**
-O mercado precifica não a EBITDA atual, mas a EBITDA normalizada em 3–5 anos, quando:
-- Volume atingiu massa crítica de diluição de custos fixos;
-- Cobertura de pagadores está estabelecida (menores glosas, maior net revenue);
-- SG&A escalou menos que a receita (alavancagem operacional);
-- P&D se estabilizou como % da receita.
-Natera, por exemplo, tem como alvo margem EBITDA de 20–25% em estado estacionário — implícita no modelo de sell-side atual.
+**5. Barreiras regulatórias e científicas:**
+- O processo de PMA da FDA do Caris levou anos e custou dezenas de milhões.
+- O FIND trial da Natera para CRC screening tem 17.500 participantes e levará anos.
+- A validação clínica do Signatera abrange múltiplos estudos (CIRCULATE, ISPY-2, DARE, etc.).
+- Essas barreiras protegem o moat dos players estabelecidos.
 
-**4. Dados genômicos proprietários como ativo estratégico**
-A base de dados de Caris (>300K perfis moleculares), de Natera (milhões de exames NIPT e Signatera) e de Guardant (base de ctDNA) são ativos que apreciam com o tempo e se tornam barreiras de entrada para novos competidores. Farmacêuticas pagam prêmio para acessar esses dados em programas de desenvolvimento de drogas.
+**6. Escassez de ativos públicos em genômica diagnóstica:**
+O número de empresas públicas puras nesse espaço é pequeno. Isso cria prêmio de liquidez e de "purity of exposure" para investidores institucionais.
 
-**5. Validação clínica e aprovação regulatória como fosso**
-Obter aprovação FDA de um teste como companion diagnostic (CDx) ou de um teste de rastreamento (como o Shield) é um processo de 5–10 anos com custo de US$ 50–200M em estudos clínicos. Esse fosso regulatório cria barreira de entrada significativa para novos players.
-
-**6. Cobertura de Medicare como alavanca de crescimento não-linear**
-Quando o Medicare (50M segurados nos EUA) estabelece cobertura para um novo teste genômico, a receita potencial cresce de forma abrupta. Cada conquista de cobertura Medicare é um catalisador de receita e de rerating de valuation.
-
-**7. Escassez de ativos públicos puros em genômica diagnóstica**
-O número de empresas públicas de diagnóstico genômico de alta qualidade é pequeno. Essa escassez eleva o prêmio de liquidez e de "pureza de exposição" ao tema para investidores institucionais.
-
-**8. Optionality de plataforma vs. laboratório**
-Empresas como Caris e Guardant estão sendo avaliadas não apenas como laboratórios de diagnóstico, mas como potenciais plataformas de dados de saúde. A receita de dados, CDx e real-world evidence tem múltiplos de mercado superiores (~20–30x receita) que a receita clínica de exames (~5–8x receita). O mix shift em direção a receita de dados é um rerating positivo de valuation.
-
----
+**7. Optionality de plataforma vs. laboratório:**
+Caris, com CDx aprovado FDA e banco de dados de >13 quadrilhões de datapoints, está sendo avaliada como plataforma de dados/AI — não como laboratório. Essa distinção é o coração da diferença entre 5-8x EV/Revenue (laboratório) e 15-20x EV/Revenue (plataforma).
 
 ### 6.3 Valuation Baseado em Receita Atual vs. Optionality Futura
 
-| Driver de Valuation | Baseado em Receita Atual | Baseado em Optionality Futura |
+| Driver | Múltiplo de Receita Típico | Exemplo |
 |---|---|---|
-| **Múltiplo típico** | 5–8x EV/Revenue | 10–20x+ EV/Revenue |
-| **Fundamento** | Negócios existentes, clientes ativos | TAM expansão, novos produtos, dados |
-| **Risco** | Baixo (já validado) | Alto (pode não materializar) |
-| **Exemplo Natera** | Panorama NIPT: ~5x receita | Signatera em oncologia + dados: 15x+ |
-| **Exemplo Guardant** | Guardant360: ~5x receita | Shield (TAM massa) + LUNAR: 10x+ |
-
-O valuation elevado dos comps reflete, em grande parte, a optionality — o mercado precifica cenários onde esses produtos se tornam padrão de cuidado em populações amplas. Se Shield se tornar o teste padrão de rastreamento de CRC para os 60M americanos elegíveis, o impacto de receita é transformacional. Esse cenário está sendo precificado com probabilidade não trivial.
+| Receita clínica madura (NIPT, ex-Panorama) | 5-7x | Produto estabelecido, crescimento moderado |
+| Receita clínica em crescimento rápido (MRD) | 10-15x | Signatera: 37% da Natera mas precificado como tese principal |
+| Receita de dados/CDx/pharma | 15-25x | Caris Strategic Data, LUNAR |
+| Optionality de rastreamento populacional | +20x | Shield (GH), Caris Detect — ainda em ramp-up |
 
 ---
 
@@ -439,86 +437,65 @@ O valuation elevado dos comps reflete, em grande parte, a optionality — o merc
 
 ### 7.1 Semelhanças com os Comps
 
-**a) Modelo de laboratório de alta complexidade genômica**
-Como Natera, Caris e Guardant, Mendelics opera laboratório especializado em análise de DNA com NGS. A lógica de economias de escala, ramp-up de volume, alavancagem operacional e ganho de margem bruta com volume são idênticas.
+**a) Alavancagem operacional idêntica em estrutura**
+A lógica de diluição de custos fixos com volume, melhora de margem bruta não-linear e path to profitability são idênticos. O modelo financeiro de Mendelics projeta o mesmo padrão que Natera demonstrou: receita de MRD escalando com custo marginal próximo de zero após os investimentos iniciais em Ultima Genomics.
 
-**b) Dependência de prescritores médicos especializados**
-A criação de demanda depende de educação de médicos especialistas — geneticistas, neurologistas, oncologistas — e do desenvolvimento de relações de confiança com prescritores. O ciclo de adoção clínica é longo e o CAC médico é elevado, assim como nos EUA.
+**b) MRD como próxima grande alavanca de valor**
+Tanto Mendelics quanto todos os comps têm MRD como o driver de crescimento mais relevante dos próximos 3-5 anos. Natera já captura isso (37% da receita); Caris está lançando em 2026; Mendelics entra em 2026 com a vantagem de custo da Ultima Genomics.
 
-**c) Complexidade de reembolso e billing**
-A navegação entre planos de saúde, reembolsos, glosas e out-of-pocket é um desafio operacional relevante também no Brasil, embora com as especificidades da ANS, do rol de procedimentos e da lógica de negação por operadoras de saúde.
+**c) Dados genômicos como ativo estratégico crescente**
+O banco de 300K+ genomas LatAm da Mendelics é estrategicamente análogo — e potencialmente mais valioso per capita — ao banco americano dos comps, dado que população LatAm é sub-representada globalmente (80% dos dados globais são de ascendência europeia).
 
-**d) Portfólio expandindo de doenças raras para oncologia**
-A trajetória de Mendelics de doenças raras → pré-natal → oncogenética → perfil somático de tumores é análoga à expansão de portfolio que os comps americanos fizeram — e que foi recompensada pelo mercado com múltiplos crescentes.
-
-**e) Dados genômicos como ativo estratégico**
-Mendelics acumulou uma base de dados genômicos da população brasileira que é única. Em um contexto global de interesse crescente em diversidade genômica (populações como a brasileira, com alta miscigenação, são sub-representadas nos grandes bancos de dados genômicos mundiais), esses dados têm valor estratégico crescente para farmacêuticas globais.
-
----
+**d) Prescritores como ativo de rede**
+Os 22.630 médicos prescritores ativos da Mendelics são o equivalente local da base de 10.000+ oncologistas e obstetras ativos da Natera. Network effect difícil de replicar.
 
 ### 7.2 Diferenças Críticas por Estar no Brasil
 
-**a) Tamanho do mercado e poder aquisitivo**
-O PIB per capita do Brasil (~US$ 9–10K) é ~6x menor que o dos EUA (~US$ 60K). O mercado de saúde privada (ANS: ~50M beneficiários) tem capacidade de pagamento por exame substancialmente inferior. Tickets praticados em BRL são, em paridade de poder de compra, significativamente menores que os USD dos comps.
+**a) TAM absoluto menor, mas penetração muito menor:**
+O mercado de diagnóstico genético no Brasil está muito menos penetrado que nos EUA. Isso implica crescimento de vários anos à frente, mas também ramp-up mais lento dado menor base instalada de prescritores especializados.
 
-**b) Maturidade do sistema de reembolso**
-- Nos EUA, Medicare/Medicaid e planos privados têm mecanismos estabelecidos de cobertura de novos testes genéticos (ADLT, MolDX, LCD). O processo é lento, mas existe e é estruturado.
-- No Brasil, a incorporação de novos exames ao rol da ANS é gerida pela CONITEC (para SUS) e por decisões de cobertura de cada operadora para planos privados. O processo é mais lento, menos estruturado e mais dependente de litígio judicial (judicialização da saúde).
-- A dependência de out-of-pocket (pagamento direto pelo paciente) é maior no Brasil — o que limita a escala mas reduz o ciclo de cobrança.
+**b) Sistema de reembolso:**
+- EUA: Medicare (~12% da receita da Natera) + planos privados bem estruturados. Processo demora mas é sistêmico.
+- Brasil: ANS cobre 47 doenças genéticas mandatoriamente (regulação 2014/2021), mas a maioria dos exames avançados (MRD, exoma completo, Rare Diseases complex) ainda dependem de: (i) negociação caso a caso com operadoras, (ii) judicialização, ou (iii) pagamento OOP.
+- O CIM da Mendelics confirma: planos de saúde representam apenas 13% da receita — bem abaixo da dependência de Medicare/privados dos comps americanos.
 
-**c) SUS como oportunidade e risco**
-O SUS cobre ~75% da população brasileira. A incorporação de exames genéticos no SUS seria transformacional para volume, mas:
-- Os preços praticados pelo SUS são muito inferiores ao mercado privado.
-- O prazo de recebimento é longo.
-- Os processos de licitação são complexos.
-- A escala necessária exige investimentos significativos em logística e capacidade.
-- *Risco de dependência*: receita SUS relevante cria concentração em um único pagador governamental.
+**c) Preço e poder aquisitivo:**
+- Ticket médio de Rare Diseases na Mendelics: R$ 1.346 (~US$ 270) vs. ticket médio de NIPT da Natera de ~US$ 600 e Signatera de ~US$ 1.200.
+- Menor preço é consequência de menor poder aquisitivo e menor reembolso estrutural — mas também permite maior acesso e volume.
 
-**d) Penetração de genética médica**
-O Brasil tem deficit estrutural de médicos geneticistas clínicos e de laboratorialistas em genômica. A base de prescritores treinados para solicitar exames genéticos avançados é menor, o que cria tanto oportunidade (crescimento longo) quanto limitação (crescimento mais lento).
+**d) Setor público como oportunidade e risco:**
+- SUS e entidades sem fins lucrativos representam 28% da receita da Mendelics — o maior segmento.
+- O Programa Genomas Brasil (2020) e o PDIL junto ao Hospital das Clínicas (FMUSP) são catalisadores de demanda pública.
+- Risco: concentração em pagador governamental, prazo de recebimento longo, preços regulados.
 
-**e) Infraestrutura de tecnologia e dados**
-Mendelics opera com tecnologia comparável às empresas internacionais (NGS Illumina, bioinformática moderna), mas a infraestrutura de dados, integração com prontuários eletrônicos (HIS/LIS) e conectividade com o ecossistema de saúde brasileiro é menos desenvolvida que nos EUA.
+**e) Concorrência local diferente:**
+Segundo o CIM, os incumbentes regionais (Dasa, Fleury/Einstein) operam como "dispatchers" — revendem testes da Natera e Guardant com exposição cambial e margens comprimidas. Mendelics opera como plataforma integrada verticalmente, com custo em BRL e IP próprio — estruturalmente superior em margem quando o volume justifica.
 
-**f) Risco cambial e macroeconômico**
-Qualquer valuation em USD de uma empresa brasileira deve incorporar o risco cambial (BRL/USD historicamente volátil) e o risco macroeconômico do Brasil (inflação, taxa de juros Selic, ciclo político).
+**f) MRD via Ultima Genomics — vantagem assimétrica:**
+A exclusividade da Ultima Genomics em Brasil e Colômbia por 5 anos cria uma barreira que os concorrentes simplesmente não conseguem replicar no curto prazo. Isso é análogo — e em certos aspectos superior — à vantagem tecnológica de Signatera nos EUA, dado que o custo unitário de sequenciamento da Ultima é fundamentalmente menor.
 
----
+### 7.3 Potenciais Vantagens Competitivas Únicas de Mendelics
 
-### 7.3 Vantagens Competitivas de Mendelics
-
-**a) Liderança de mercado e escala local**
-Ser o maior laboratório de genética diagnóstica do Brasil confere vantagens de escala de custos, relacionamento médico e reconhecimento de marca que são difíceis de replicar no curto prazo por competidores ou por entrantes internacionais.
-
-**b) Base de dados genômicos da população brasileira**
-Dado o interesse crescente de farmacêuticas globais em dados de populações geneticamente diversas (como a brasileira), Mendelics possui um ativo único que pode gerar receita de parcerias ainda não explorada.
-
-**c) Portfólio de exames abrangente**
-O portfólio que cobre doenças raras, pré-natal, oncologia e farmacogenômica cria uma proposta de valor de "laboratório genômico completo" que é difícil de competir com laboratórios mais especializados.
-
-**d) Know-how técnico e capital intelectual**
-A equipe de geneticistas, bioinformatas e especialistas acumulada ao longo de >10 anos é um ativo de difícil replicação — o mercado de profissionais qualificados em genômica no Brasil é pequeno.
-
-**e) Custo operacional em BRL**
-Para atrair capital internacional (PE ou estratégico), a operação em BRL pode ser uma vantagem de custo relativo: salários de laboratório, infraestrutura e overhead administrativo são mais baixos em USD do que nos EUA, criando espaço para margens superiores em termos de custo de produção se comparados a comps americanos.
-
----
+1. **Custo operacional em BRL**: Custos laboratoriais, salários técnicos e overhead em reais criam estrutura de custo intrinsecamente mais competitiva em termos de USD.
+2. **300K+ genomas LatAm**: Ativo de dados sem precedente, crescentemente valioso para pharma global.
+3. **Exclusividade Ultima Genomics**: 10x redução de custo de sequenciamento em território exclusivo.
+4. **NPS de 95,6**: Lealdade de prescritores que leva anos para construir.
+5. **Operações em 28 países**: Receita internacional de 16% (R$ ~15M), crescendo.
+6. **Posição #3 no ClinVar global**: Credibilidade científica internacional que atrai parcerias pharma.
 
 ### 7.4 Riscos de Extrapolar Múltiplos Americanos
 
-**Não aplicar múltiplos de comps americanos diretamente a Mendelics sem os seguintes ajustes:**
+**Aplicar diretamente os múltiplos dos comps a Mendelics gera erro significativo. Ajustes necessários:**
 
-1. **Desconto de país/mercado emergente**: empresas brasileiras de saúde tipicamente negociam com desconto de 30–50% em relação a comps americanos comparáveis, refletindo risco macro, regulatório e cambial.
+| Fator de Desconto | Desconto Estimado | Justificativa |
+|---|---|---|
+| Risco país / emergente | 30-40% | Macro Brasil, câmbio, taxa Selic, risco político |
+| Iliquidez (privada) | 20-30% | vs. comps públicos com mercado líquido |
+| Diferença de TAM | 20-30% | TAM Brasil << TAM EUA |
+| Ausência de reembolso estrutural | 15-25% | Sem Medicare equivalent; dependência de OOP/público |
+| Mix de receita menos premium | 10-20% | Sem pharma/dados relevante ainda; sem CDx |
 
-2. **Desconto de liquidez**: empresa privada brasileira tem desconto adicional de iliquidez de 20–30% vs. empresa pública americana.
-
-3. **Diferença de TAM**: o TAM brasileiro é menor em absoluto que o americano, mesmo que a oportunidade de crescimento percentual seja elevada.
-
-4. **Diferença de modelo de receita**: sem componente significativo de pharma/dados, Mendelics tem mix de receita menos premium que os comps, justificando múltiplo de receita inferior.
-
-5. **Risco de reembolso**: o sistema de reembolso brasileiro é mais imprevisível e menos estruturado, adicionando risco ao modelo financeiro.
-
-**Abordagem recomendada**: usar os comps para calibrar o potencial de margem e de crescimento do setor (tese de mercado), mas construir o valuation de Mendelics a partir de métricas intrínsecas brasileiras (receita, crescimento, margens) com múltiplos ajustados por desconto de país, liquidez e diferença de modelo.
+**Abordagem recomendada**: construir valuation intrínseco de Mendelics a partir de DCF baseado em métricas brasileiras (receita, margem, crescimento) com múltiplos de saída validados por comps brasileiros de saúde e por transações de M&A no setor de diagnóstico LatAm — usando os comps americanos apenas para calibrar a tese setorial e o potencial de margem em estado estacionário.
 
 ---
 
@@ -526,134 +503,178 @@ Para atrair capital internacional (PE ou estratégico), a operação em BRL pode
 
 ### 8.1 O Que os Comps Indicam Sobre o Potencial Econômico do Setor
 
-Os comps americanos validam que o setor de genômica diagnóstica possui:
-- **Unit economics positivos** no nível do exame, com margem bruta de 50–65%.
-- **Alavancagem operacional significativa**: à medida que o volume escala, os custos fixos são diluídos e a margem EBITDA melhora de forma não-linear.
-- **Múltiplas avenidas de monetização**: além dos exames clínicos, os dados genômicos acumulados se tornam ativos de crescente valor para a indústria farmacêutica.
-- **Trajetória clara de melhora de rentabilidade**: Natera demonstra concretamente a convergência para EBITDA positivo conforme o volume e o reembolso madurecem.
+Os comps americanos — especialmente o caso Caris em FY25 — validam empiricamente que:
+1. **Unit economics são fundamentalmente saudáveis**: gross margins de 63-66% são alcançáveis quando o volume e o reembolso se consolida.
+2. **A jornada de EBITDA negativo → positivo é real e observável**: Caris demonstrou isso em FY25 via CDx approval. Natera demonstra via crescimento de Signatera (breakeven projetado FY27E).
+3. **Dados são o segundo ativo**: a Caris Strategic Data com 66% de gross margin (vs. molecular profiling a 65,8%) mostra que o banco de dados tem margem superior ao exame clínico que o gerou.
+4. **MRD é a categoria de maior crescimento e potencial**: Signatera cresceu de zero em 2019 para ~US$ 830M em FY25E (~37% da Natera). MRD TAM de US$ 15-20B ainda está <10% penetrado.
 
-O setor não é uma aposta especulativa — é um setor com economias de unidade validadas e trajetória de rentabilidade conhecida, que está em fase de ramp-up de mercado.
+### 8.2 A Contradição Aparente Resolvida
 
-### 8.2 A Contradição Aparente: Alta Receita, EBITDA Negativo, Valuation Elevado
+A contradição entre receita alta, EBITDA negativo e valuation elevado se resolve via quatro componentes:
 
-Essa contradição se resolve pela compreensão de que:
+1. **Escolha deliberada**: P&D e SG&A são investimentos em crescimento futuro, não custos irrecuperáveis.
+2. **Trajetória demonstrada**: Caris mostrou que o caminho para EBITDA positivo existe e é atingível.
+3. **Precificação de optionality**: o mercado precifica cenários (MRD em oncologia, MCED, Shield) que, se concretizados, transformam o denominador de receita de forma não-linear.
+4. **Escassez de ativos**: poucos players públicos de qualidade em genômica diagnóstica sustentam prêmio estrutural de múltiplo.
 
-1. O EBITDA negativo é **resultado de escolha deliberada de reinvestimento**, não de modelo estruturalmente inviável.
-2. O valuation elevado reflete **o valor presente de fluxos de caixa futuros** projetados sobre um TAM enorme, com crescimento de receita elevado e trajetória de margem demonstrada pelos comps mais maduros.
-3. A **optionality de plataforma** (dados, CDx, pharma) adiciona valor que não está capturado em métricas de EBITDA atual.
-4. A **escassez de ativos públicos** em genômica diagnóstica cria prêmio de liquidez para os poucos players disponíveis.
+### 8.3 KPIs a Monitorar em Mendelics
 
-Para Mendelics, a mesma lógica se aplica: o EBITDA atual pode não capturar o valor total do ativo, que reside no portfólio de exames, na base de dados, no relacionamento com prescritores e no potencial de crescimento à frente.
-
-### 8.3 Métricas-Chave para Avaliar Mendelics Além do EBITDA
-
-| Métrica | Por Que Importa | Pergunta de Diligence |
+| KPI | Por Que Importa | Pergunta de Diligence |
 |---|---|---|
-| **Receita por linha de exame** | Identifica os motores de crescimento e o mix de receita | Qual o breakdown de receita por produto? |
-| **Margem bruta por exame** | Valida unit economics por produto | Qual o COGS por exame por linha? |
-| **Volume de exames por mês/ano** | Mede escala e utilização da capacidade instalada | Qual a capacidade instalada vs. utilização atual? |
-| **Ticket médio por exame** | Indica pricing power e mix de pagadores | Qual o ticket médio por pagador (plano/OOP/SUS)? |
-| **Mix de pagadores** | Indica previsibilidade e qualidade da receita | Qual o % de receita por pagador? |
-| **Taxa de glosa/negativa** | Mede eficiência do billing e risco de receita | Qual a taxa de glosa por plano e por produto? |
-| **Prazo médio de recebimento (PMR)** | Impacta geração de caixa | Qual o PMR por pagador? |
-| **CAC médico (custo de aquisição de prescritor)** | Indica eficiência comercial | Qual o custo para adicionar um novo prescritor ativo? |
-| **Recorrência de prescritores** | Mede lealdade e stickiness da base médica | Qual % dos prescritores envia exames recorrentemente? |
-| **Crescimento de volume por especialidade** | Identifica onde está crescendo mais rápido | Qual o crescimento de oncogenética vs. doenças raras? |
-| **Contribuição marginal por exame** | Valida alavancagem operacional | Qual o custo marginal de processar mais um exame? |
-| **Base de dados genômicos** | Quantifica o ativo de dados | Quantos exomes/genomas completos no banco? |
+| Receita por linha de produto | Identifica motores de crescimento | Breakdown completo por produto, não apenas por canal |
+| Margem bruta por exame (por produto) | Valida unit economics | COGS breakdown: sequenciamento + mão de obra + overhead |
+| Utilização da capacidade instalada | Mede headroom de alavancagem operacional | Throughput atual vs. capacidade instalada |
+| Ticket médio por pagador | Pricing power e mix | Ticket por plano / OOP / público / pharma |
+| Taxa de glosa e PMR | Qualidade e velocidade da receita | Glosa por operadora; prazo médio de recebimento |
+| Volume e receita MRD (a partir de 2026) | Prova de conceito da parceria Ultima | # de kits vendidos; # de pacientes no programa |
+| CAC médico por especialidade | Eficiência comercial | Custo por prescritor novo; retenção de prescritores ativos |
+| Receita internacional | Escalabilidade do modelo | Pipeline de contratos internacionais; expansão LatAm |
+| Receita pharma/dados | Mix shift para maior margem | Pipeline de parcerias; volume de dados transacionados |
+| Receita recorrente (MRD 4/8-pack) | LTV do paciente | Taxa de adesão a pacotes de surveillance |
 
 ### 8.4 Perguntas de Diligence Prioritárias
 
-**Financeiras:**
-1. Qual é o breakdown de receita, COGS e margem bruta por linha de produto (doenças raras, NIPT, oncologia, farmacogenômica)?
-2. Qual é a taxa de crescimento de receita dos últimos 24 meses por produto?
-3. Qual é a taxa de glosa por plano de saúde e por tipo de exame?
-4. Qual é o prazo médio de recebimento por segmento de pagador?
-5. Qual a projeção de break-even operacional (EBITDA) no modelo de gestão?
+**Financeiras e Operacionais:**
+1. Qual é o COGS detalhado por linha de produto (sequenciamento + mão de obra + bioinformática + overhead + logística)?
+2. Qual é a utilização atual da capacidade instalada (m² de laboratório, throughput de sequenciadores)?
+3. Qual é o break-even de volume no MRD dado o custo da Ultima Genomics?
+4. Qual é o prazo médio de recebimento por segmento de pagador e qual a taxa de glosa histórica?
 
-**Operacionais:**
-6. Qual é a capacidade instalada de sequenciamento (throughput/mês) e qual é a utilização atual?
-7. Qual é o custo por exoma, por NIPT e por painel oncológico (reagentes + mão de obra + bioinformática)?
-8. Qual é a dependência de fornecedores únicos (ex.: Illumina para sequenciamento)?
+**Comerciais e de Acesso:**
+5. Qual é o custo de aquisição de um prescritor ativo por especialidade médica?
+6. Qual é a taxa de retenção/recorrência de prescritores ativos (% enviando exames recorrentemente)?
+7. Quais planos de saúde já têm contrato estabelecido vs. negociação caso a caso?
+8. Qual é o pipeline de contratos pharma (volume + ticket + prazo)?
 
-**Comerciais:**
-9. Quantos prescritores ativos a empresa possui por especialidade?
-10. Qual é o custo de aquisição de um novo prescritor ativo?
-11. Qual é a taxa de retenção/recorrência de prescritores ativos?
-12. Qual é o pipeline de contratos com planos de saúde em negociação?
-
-**Regulatórias/Reembolso:**
-13. Quais exames já têm cobertura formal no rol da ANS? Quais dependem de negociação individual ou judicial?
-14. Há exames em processo de incorporação na CONITEC/SUS?
-15. Qual é a conformidade com regulatório ANVISA para diagnóstico molecular (acreditação, controle de qualidade)?
+**Regulatórias e Estratégicas:**
+9. Quais são os termos exatos do contrato com Ultima Genomics (exclusividade, mínimos de volume, pricing, renovação)?
+10. Qual é o status regulatório do produto MRD junto à ANVISA e à ANS?
+11. Qual é a estratégia de pricing do MRD no Brasil (OOP vs. plano vs. SUS)?
+12. Existe risco de exclusividade Ultima ser contestada por concorrentes?
 
 **Dados e Tecnologia:**
-16. Qual é o tamanho e a estrutura do banco de dados genômicos? Qual o processo de curadoria?
-17. Há contratos ou conversas com farmacêuticas para uso dos dados?
-18. Qual é a plataforma de bioinformática? É proprietária ou baseada em ferramentas abertas/terceiros?
-
-### 8.5 KPIs a Acompanhar no Monitoramento Pós-Investimento
-
-Se a tese de investimento for aprovada, os KPIs de acompanhamento devem incluir:
-
-**Crescimento e Receita:**
-- Receita total e por linha de produto (M/M e A/A)
-- Volume de exames por linha de produto
-- Ticket médio por exame por pagador
-- Net revenue realization (receita líquida após glosas)
-
-**Qualidade da Receita:**
-- Mix de pagadores (% planos privados / % SUS / % OOP)
-- Taxa de glosa por plano e por produto
-- Prazo médio de recebimento (PMR)
-- Concentração de receita por cliente/plano
-
-**Eficiência Operacional:**
-- Margem bruta por linha de produto
-- COGS por exame (reagentes, mão de obra, bioinformática)
-- Utilização da capacidade instalada
-- Contribuição marginal por exame incremental
-
-**Comercial e Go-to-Market:**
-- Número de prescritores ativos (por especialidade)
-- Número de novos prescritores adquiridos por período
-- Taxa de retenção de prescritores
-- CAC médico por especialidade
-
-**Dados e Plataforma:**
-- Tamanho do banco de dados genômicos (n de exames armazenados)
-- Pipeline de parcerias com farmacêuticas
-- Receita de dados/parceria (% do total)
+13. Qual é a estrutura e curadoria do banco de 300K+ genomas? Quem controla os dados? Há consentimento adequado para monetização via pharma?
+14. Quais são as conversas ativas com farmacêuticas globais para parceria de dados?
+15. O Abracadabra é IP próprio, defensável e documentado? Há planos de expansão B2B?
 
 ---
 
-## Apêndice: Tabela Comparativa Consolidada
+## Apêndice I: Tabela Comparativa Consolidada — Visão Geral
 
 | Dimensão | Mendelics | Natera | Guardant Health | Caris Life Sciences |
 |---|---|---|---|---|
 | **País / mercado** | Brasil | EUA | EUA | EUA |
-| **Status de capital** | Privada | Pública (NTRA) | Pública (GH) | Privada |
-| **Receita anual** | Conf. diligence | ~US$ 1,5B | ~US$ 750M | ~US$ 900M (est.) |
-| **Crescimento receita** | Conf. diligence | ~30%/ano | ~20–25%/ano | ~25%/ano (est.) |
-| **Gross margin** | Conf. diligence | ~50–56% | ~56–62% | ~60–65% (est.) |
-| **EBITDA margin** | Conf. diligence | ~(10–15%) | ~(35–40%) | Próx. breakeven (est.) |
-| **Produto principal** | Doenças raras (exoma) | NIPT / Signatera | Guardant360 / Shield | CMI (perfil multi-ômico) |
-| **Oncologia** | Hereditária/genética | MRD via ctDNA | Biópsia líquida / MRD | Perfil molecular completo |
-| **NIPT** | Sim | Líder (Panorama) | Não | Não |
-| **Farmacogenômica** | Sim (incipiente) | Não é foco | Não é foco | Não é foco |
-| **Receita de dados/pharma** | Incipiente | ~10% | ~20–25% | ~30–35% |
-| **Reembolso** | ANS + OOP + SUS | Medicare + privados EUA | Medicare + privados EUA | Medicare + privados EUA |
-| **Tamanho do TAM** | Menor (Brasil) | Grande (EUA) | Grande (EUA) | Grande (EUA) |
-| **Barreira de dados** | Dados brasileiros únicos | Maior base NIPT/ctDNA | Base ctDNA oncologia | Maior base multi-ômica |
-| **Barreira regulatória** | ANVISA/ANS | FDA (CDx, ADLT) | FDA (PMA Shield) | FDA (CDx) |
-| **Risco cambial** | Alto (BRL) | Nenhum (USD) | Nenhum (USD) | Nenhum (USD) |
-| **Desconto de país** | Aplicável (~30–50%) | N/A | N/A | N/A |
-| **Valuation potencial** | Conf. diligence | ~14–18x EV/Rev | ~7–10x EV/Rev | ~10–15x EV/Rev (est.) |
+| **Status (mai/26)** | Privada (Series C) | Pública (NTRA) | Pública (GH) | Pública (CAI, IPO 2025) |
+| **Receita FY25** | R$ 85,5M | US$ 2.221M (E, Citi) | ~US$ 1.080M (E) | US$ 812M (GS) |
+| **Crescimento FY24→25** | +25% | +30,9% | ~+20% (E) | ~+25% (E) |
+| **Gross Margin FY25** | Conf. diligence | 63,1% | ~58% (E) | 66,4% |
+| **EBITDA FY25** | R$ 12M (14%) | (US$ 317M) adj. | (~US$ 300M) (E) | US$ 137,7M adj. |
+| **Capex FY25** | Conf. diligence | ~US$ 92M (E) | — | US$ 16,3M |
+| **Produto principal** | Doenças raras (WES) | Women's Health + Signatera | G360 CDx + Shield | MI Cancer Seek (CDx) |
+| **CDx FDA aprovado** | Não | Não | G360 CDx | MI Cancer Seek (nov/24) |
+| **Market Cap / EV** | Conf. diligence | ~US$ 34,6B (jan/26) | ~US$ 7B (E) | US$ 5,3B (abr/26) |
+| **EV / Revenue FY25** | — | ~15x | ~7x | ~5,6x |
+| **EV / Revenue FY26E** | — | ~10x (GS est.) | ~5x (E) | ~2,5x (GS est.) |
 
 ---
 
-*Este memo foi preparado para uso exclusivo do comitê de investimento. As informações referentes a Mendelics dependem de confirmação em processo de diligence. Os dados financeiros de Natera e Guardant Health são baseados em informações públicas; os dados de Caris Life Sciences são estimativas de mercado. Nenhuma informação aqui contida constitui recomendação de investimento.*
+## Apêndice II: Breakdown de Receita FY2025 por Produto — Foco em MRD
+
+*Esta tabela sintetiza os dados reportados ou estimados para o FY2025 com destaque para a contribuição de MRD em cada empresa. Objetivo: evidenciar em que estágio cada empresa está na monetização de MRD.*
+
+### Natera — FY25E (Fonte: Citi Research IoC, jan/2026)
+
+| Segmento | Receita FY25E (US$M) | % da Receita | Notas |
+|---|---|---|---|
+| Women's Health (NIPT + Carrier Screening) | ~US$ 1.195M | ~53,8% | Panorama (NIPT) + Horizon. Crescimento ~15-20% YoY. Produto maduro. |
+| **Signatera — MRD/ctDNA (Oncologia)** | **~US$ 825M** | **~37,2%** | **Tumor-informed ctDNA. ~794K testes (est.). ASP: US$ 1.050 (FY24) → US$ 1.200 (fim 2025). Market share: >80% em MRD solid tumor nos EUA.** |
+| Organ Health (Prospera + Renasight) | ~US$ 185M | ~8,3% | Transplante renal/cardíaco + nefrologia genética |
+| Licensing & Other | ~US$ 16M | ~0,7% | Plataforma Constellation; parceiros internacionais |
+| **Total** | **US$ 2.221M** | **100%** | **+30,9% vs. FY24 (US$ 1.697M)** |
+
+**MRD como % do total Natera FY25E: ~37,2% (~US$ 825M)**
+
+*Nota metodológica: FY24 breakdown confirmado no IoC (Women's Health 58,9%, Signatera 31%, Organ Health 9,4%, Licensing 0,7%). FY25E estimado pela Citi com base em: (i) volume Signatera de ~794K testes; (ii) ASP médio anual estimado de ~US$ 1.040 (ponderado pelo ramp ao longo do ano). Natera não reporta breakdown segmentado explícito — dados inferidos de management commentary e estimativas de sell-side.*
 
 ---
 
-**Fim do Memo**
+### Guardant Health — FY25E (Fonte: estimativas baseadas no CIM e conhecimento de mercado)
+
+*(Sem IoC específico fornecido. Dados estimados com base em reportes públicos da companhia, referências no CIM da Mendelics e consensus de sell-side.)*
+
+| Segmento | Receita FY25E (US$M) | % da Receita | Notas |
+|---|---|---|---|
+| Guardant360 CDx (Therapy Selection) | ~US$ 610M | ~56% | Liquid biopsy para therapy selection. FDA CDx aprovado. Produto principal e mais maduro. |
+| Shield (CRC Screening) | ~US$ 190M | ~18% | FDA aprovado jun/2024. Medicare coverage em negociação. Ramp-up acelerado. |
+| LUNAR / Pharma R&D | ~US$ 215M | ~20% | Parcerias com farmacêuticas para uso de ctDNA em desenvolvimento clínico. |
+| **Guardant Reveal — MRD** | **~US$ 65M** | **~6%** | **LDT blood-based para MRD. Sem NCD Medicare aprovado. Em desenvolvimento clínico.** |
+| **Total** | **~US$ 1.080M** | **100%** | **Receita FY26E estimada em US$ 1.272M pelo CIM (EV/Sales FY26E: 9,4x)** |
+
+**MRD como % do total Guardant FY25E: ~6% (~US$ 65M)**
+
+*Nota: Guardant Reveal está em ramp-up precoce. O produto MRD da Guardant não possui NCD Medicare aprovado, limitando o potencial de receita vs. Signatera (que tem múltiplas LCDs Medicare e é o padrão de mercado). O TAM do MRD estimado pela Guardant em seu Investor Day é US$ 20B — indicando espaço expressivo para crescimento de Reveal se aprovação de cobertura for obtida.*
+
+---
+
+### Caris Life Sciences — FY25 (Fonte: Goldman Sachs IoC, 1 abr/2026)
+
+| Segmento | Receita FY25 (US$M) | % da Receita | Notas |
+|---|---|---|---|
+| Tissue Profiling — MI Profile / MI Cancer Seek | ~US$ 682M | 84% | ASP uplift de +83% com CDx. MI Cancer Seek (CDx FDA) reembolsado a US$ 8.455. GM tissue: 65,8%. |
+| Liquid Profiling — Caris Assure | ~US$ 81M | 10% | WES/WTS blood-based. LDT para Therapy Selection. ASP: US$ 2.517 (FY25). |
+| Pharma R&D Services | ~US$ 49M | 6% | Strategic Data (66% do segmento), Core Biopharma (24%), Discovery (9%). GM: 77%. |
+| **MRD — Caris Assure MRD** | **US$ 0** | **0%** | **Pipeline para 2026. Dados em submissão ao MolDx para cobertura. Caris Assure é atualmente usado para Therapy Selection, não MRD.** |
+| **Total** | **US$ 812M** | **100%** | **EBITDA adj.: US$ 137,7M. FCF: US$ 66,9M. Gross Margin: 66,4%** |
+
+**MRD como % do total Caris FY25: 0% — produto em pipeline para 2026**
+
+*Nota crítica: Caris Assure (plataforma líquida, 10% da receita) será a base para o produto MRD, mas nenhuma receita de MRD específica foi reportada em FY25. A plataforma Assure está sendo usada atualmente para Therapy Selection em pacientes metastáticos — a extensão para MRD/adjuvante requer submissão separada ao MolDx e determinação de cobertura. O lançamento de Caris Assure MRD é o próximo grande catalisador de receita da empresa após o CDx tissue.*
+
+---
+
+### Mendelics — FY25 (Fonte: ABC Brasil CIM e modelo financeiro do investidor, mai/2026)
+
+| Segmento | Receita Líquida FY25 (R$ 000) | % da Receita | Volume | Ticket Médio |
+|---|---|---|---|---|
+| Doenças Raras & Neurologia | R$ 60.218 | 70,5% | 44.735 exames | R$ 1.346 |
+| Core Facility (white-label) | R$ 15.553 | 18,2% | 5.746 exames | R$ 2.707 |
+| Oncologia (hereditária) | R$ 5.096 | 6,0% | 4.873 exames | R$ 1.046 |
+| SaaS | R$ 4.589 | 5,4% | 12.700 unidades | R$ 361 |
+| **MRD** | **R$ 0** | **0%** | **0** | **Pipeline 2026 — R$ 5.817 projetado** |
+| **Total Net Revenue** | **R$ 85.456** | **100%** | **~55.000 exames** | **R$ 1.554 médio** |
+| Gross Revenue (antes de deduções) | R$ 90.573 | — | — | — |
+| Deduções (PIS/COFINS + ISS ~5,65%) | (R$ 5.117) | — | — | — |
+
+**Dados adicionais FY25 (per CIM):**
+- EBITDA: R$ 12M (14,1% de margem)
+- Crescimento Net Revenue FY24→FY25: +25%
+- Net Revenue FY24: R$ 68,4M
+- Funcionários: 150
+- Médicos prescritores ativos: 22.630
+- Exames totais: 55.000
+- Receita internacional: R$ ~15,1M (16% da receita)
+- Custo de sequenciamento total FY25: R$ 29,6M (34,6% da receita)
+
+**MRD como % do total Mendelics FY25: 0% — produto em pipeline para 2026**
+
+*Nota: O pipeline de MRD da Mendelics é o produto mais estratégico e de maior impacto potencial nos próximos 3 anos. Com ticket projetado de R$ 5.817/exame (vs. média atual de R$ 1.554), a escalada de MRD transformaria o mix de receita e a margem bruta da empresa. A parceria exclusiva com Ultima Genomics confere custo de sequenciamento ~10x menor que o padrão de mercado — vantagem estrutural sem precedente para um laboratório na América Latina.*
+
+---
+
+### Tabela Resumo — MRD Breakdown FY2025
+
+| Empresa | Receita Total FY25 | Receita MRD FY25 | MRD % do Total | Status do Produto MRD | Caminho para Monetização |
+|---|---|---|---|---|---|
+| **Natera** | US$ 2.221M (E) | **~US$ 825M (Signatera)** | **~37%** | Comercial, >80% market share nos EUA | Medicare LCD consolidado; expansão de indicações; Japan 2027 |
+| **Guardant Health** | ~US$ 1.080M (E) | **~US$ 65M (Reveal)** | **~6%** | Comercial (LDT), market share baixo vs. Natera | Dependente de NCD Medicare; competição intensa com Signatera |
+| **Caris Life Sciences** | US$ 812M | **US$ 0** | **0%** | Pipeline — submissão ao MolDx em andamento | MolDx approval → LCD → cobertura Medicare; launch esperado 2026 |
+| **Mendelics** | R$ 85,5M | **R$ 0** | **0%** | Pipeline — parceria Ultima Genomics assinada | Lançamento 2026; pricing OOP inicial; reembolso ANS/SUS em desenvolvimento |
+
+---
+
+*Este memo foi preparado para uso exclusivo do comitê de investimento com base nos documentos primários fornecidos. Dados de Natera referem-se a estimativas do Citi Research (janeiro de 2026), tendo em vista que FY25 auditado seria publicado no 1Q26. Dados de Caris são FY25 auditados conforme GS IoC (abril de 2026). Dados de Mendelics são per ABC Brasil CIM (maio de 2026) e modelo financeiro do investidor. Dados de Guardant Health são estimativas de mercado — sem IoC específico fornecido. Nenhuma informação aqui contida constitui recomendação de investimento.*
+
+---
+
+**Fim do Memo — Versão 2 (com dados reais dos IoCs e CIM)**
